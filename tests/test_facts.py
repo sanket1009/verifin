@@ -43,8 +43,10 @@ NUM_ROWS = [
         "USD",
         "100118000000.0000",
     ),
-    # 3. Earnings per share, not in dollars: drop
-    num_row(ALPHABET_10K, "EarningsPerShareBasic", "", "USD/shares", "8.04"),
+    # 3. Shares outstanding, counted in shares not dollars: drop
+    num_row(
+        ALPHABET_10K, "WeightedAverageNumberOfSharesOutstandingBasic", "", "shares", "12447000000"
+    ),
     # 4. Trimble assets with no value reported: keep, value NULL
     num_row(TRIMBLE_10KA, "Assets", "", "USD", ""),
     # 5. Alphabet quarterly report, not in filings: drop
