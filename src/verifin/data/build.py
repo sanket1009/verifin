@@ -10,6 +10,7 @@ from verifin.data.companies import load_companies
 from verifin.data.facts import load_facts
 from verifin.data.filings import load_filings
 from verifin.data.line_items import load_line_items
+from verifin.data.predecessors import load_cik_predecessors
 from verifin.data.tags import load_tags
 
 TABLES = ("companies", "filings", "facts", "tags", "line_items")
@@ -22,16 +23,20 @@ ALPHABET_NET_INCOME = [
 ]
 
 
-def build_database(db_path: str, csv_path: str, quarter_dirs: list[str]) -> None:
+def build_database(
+    db_path: str, csv_path: str, predecessors_path: str, quarter_dirs: list[str]
+) -> None:
     """Build the Verifin database from the SEC files.
 
     Always starts fresh: if a file already exists at db_path, it is deleted
-    and the database is built again from scratch. Companies and filings load
-    first, because facts, tags and line_items keep only rows from filings.
+    and the database is built again from scratch. Companies, cik_predecessors and
+    filings load first, because filings needs the first two and facts, tags and
+    line_items keep only rows from filings.
 
     Args:
         db_path: Path to the DuckDB database file to create.
         csv_path: Path to the CSV file of S&P 500 companies.
+        predecessors_path: Path to the CSV file mapping old CIKs to today's companies.
         quarter_dirs: Paths to the quarter folders of SEC files.
     """
 
@@ -39,6 +44,7 @@ def build_database(db_path: str, csv_path: str, quarter_dirs: list[str]) -> None
 
     with duckdb.connect(db_path) as con:
         load_companies(con, csv_path)
+        load_cik_predecessors(con, predecessors_path)
         load_filings(con, quarter_dirs)
         load_tags(con, quarter_dirs)
         load_line_items(con, quarter_dirs)

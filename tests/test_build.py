@@ -47,6 +47,9 @@ TAG = [
     ],
 ]
 
+# No predecessors in this fake data: just the header row.
+PREDECESSORS_CSV = "old_cik,cik,first_fy,last_fy,note\n"
+
 PRE = [
     ["adsh", "report", "line", "stmt", "inpth", "rfile", "tag", "version", "plabel", "negating"],
     [ALPHABET_10K, "5", "12", "IS", "0", "H", "NetIncomeLoss", "us-gaap/2024", "Net income", "0"],
@@ -58,9 +61,11 @@ def write_tsv(path, rows):
 
 
 def build(tmp_path):
-    """Write all five fake input files, build the database, return its path."""
+    """Write the fake input files, build the database, return its path."""
     csv_path = tmp_path / "sp500.csv"
     csv_path.write_text(SP500_CSV)
+    predecessors_path = tmp_path / "predecessors.csv"
+    predecessors_path.write_text(PREDECESSORS_CSV)
     quarter_dir = tmp_path / "2025q1"
     quarter_dir.mkdir()
     write_tsv(quarter_dir / "sub.txt", SUB)
@@ -68,7 +73,7 @@ def build(tmp_path):
     write_tsv(quarter_dir / "tag.txt", TAG)
     write_tsv(quarter_dir / "pre.txt", PRE)
     db_path = str(tmp_path / "verifin.duckdb")
-    build_database(db_path, str(csv_path), [str(quarter_dir)])
+    build_database(db_path, str(csv_path), str(predecessors_path), [str(quarter_dir)])
     return db_path
 
 
