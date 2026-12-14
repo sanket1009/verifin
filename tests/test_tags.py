@@ -115,3 +115,17 @@ def test_empty_crdr_and_doc_are_null(tmp_path):
     doc = con.execute("SELECT doc FROM tags WHERE tag = 'AccruedRevenueShare'").fetchone()
     assert crdr == (None,)
     assert doc == (None,)
+
+
+def test_keeps_one_copy_per_tag_across_quarters_preferring_a_definition(tmp_path):
+    # The same standard tag in two quarter files. The first copy has no
+    # definition, so keeping whichever copy comes first would lose it.
+    without_doc = [*TAG_ROWS[0][:8], ""]
+    with_doc = TAG_ROWS[0]
+    write_tag(tmp_path / "2025q1", [without_doc])
+    write_tag(tmp_path / "2025q2", [with_doc])
+    con = duckdb.connect()
+    con.execute("CREATE TABLE filings (adsh VARCHAR PRIMARY KEY)")
+    load_tags(con, [str(tmp_path / "2025q1"), str(tmp_path / "2025q2")])
+    rows = con.execute("SELECT tag, version, doc FROM tags").fetchall()
+    assert rows == [("NetIncomeLoss", "us-gaap/2024", with_doc[8])]
