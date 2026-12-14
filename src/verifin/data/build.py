@@ -22,6 +22,13 @@ ALPHABET_NET_INCOME = [
     (datetime.date(2024, 12, 31), Decimal("100118000000.0000")),
 ]
 
+# Companies allowed to have no annual report in the last 15 months, with the reason.
+# Remove a company from this list once it files its first 10-K.
+KNOWN_WITHOUT_RECENT_FILING = {
+    2089271: "Honeywell Aerospace: spun off from Honeywell in 2026, no 10-K filed yet",
+    2128626: "Vylor: new in 2026, no 10-K filed yet",
+}
+
 
 def build_database(
     db_path: str, csv_path: str, predecessors_path: str, quarter_dirs: list[str]
@@ -54,8 +61,12 @@ def build_database(
 def find_problems(con: duckdb.DuckDBPyConnection) -> list[str]:
     """Check the built database and return a list of problems found.
 
-    Checks that no table is empty, that facts has no duplicate rows, and that
-    Alphabet's FY2024 10-K gives the known net income for 2022 to 2024.
+    Checks that no table is empty, that facts has no duplicate rows, that
+    Alphabet's FY2024 10-K gives the known net income for 2022 to 2024, and that
+    every company has an annual report filed within 15 months of the newest
+    filing in the database (unless it is in KNOWN_WITHOUT_RECENT_FILING). The
+    last check catches a company whose filings were dropped, for example because
+    it moved to a new CIK that is missing from cik_predecessors.
     An empty list means every check passed.
     """
 
@@ -84,5 +95,18 @@ def find_problems(con: duckdb.DuckDBPyConnection) -> list[str]:
     ).fetchall()
     if net_income != ALPHABET_NET_INCOME:
         problems.append(f"Alphabet net income: expected {ALPHABET_NET_INCOME}, got {net_income}")
+
+    missing = con.execute("""
+        SELECT c.cik, c.name
+        FROM companies AS c
+        LEFT JOIN filings AS f ON f.company_cik = c.cik
+        GROUP BY c.cik, c.name
+        HAVING max(f.filed) IS NULL
+            OR max(f.filed) < (SELECT max(filed) FROM filings) - INTERVAL 15 MONTH
+        ORDER BY c.name
+    """).fetchall()
+    for cik, name in missing:
+        if cik not in KNOWN_WITHOUT_RECENT_FILING:
+            problems.append(f"{name} (CIK {cik}) has no annual report in the last 15 months")
 
     return problems

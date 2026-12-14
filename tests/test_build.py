@@ -126,3 +126,37 @@ def test_finds_wrong_net_income(tmp_path):
         problems = find_problems(con)
     assert len(problems) == 1
     assert problems[0].startswith("Alphabet net income: expected")
+
+
+def add_company(con, cik, name):
+    con.execute("INSERT INTO companies VALUES (?, ?, ['X'], 'Energy', 'Oil')", [cik, name])
+
+
+def test_finds_company_without_filings(tmp_path):
+    db_path = build(tmp_path)
+    with duckdb.connect(db_path) as con:
+        add_company(con, 34088, "Old Oil Co")
+        assert find_problems(con) == [
+            "Old Oil Co (CIK 34088) has no annual report in the last 15 months"
+        ]
+
+
+def test_finds_company_whose_last_filing_is_old(tmp_path):
+    db_path = build(tmp_path)
+    with duckdb.connect(db_path) as con:
+        add_company(con, 34088, "Old Oil Co")
+        # Last annual report filed two years before the newest filing (2025-02-05).
+        con.execute("""
+            INSERT INTO filings VALUES ('0000034088-23-000001', 34088, 34088, '10-K',
+                2022, 'FY', '1231', DATE '2022-12-31', DATE '2023-02-01', false)
+        """)
+        assert find_problems(con) == [
+            "Old Oil Co (CIK 34088) has no annual report in the last 15 months"
+        ]
+
+
+def test_known_new_company_is_not_a_problem(tmp_path):
+    db_path = build(tmp_path)
+    with duckdb.connect(db_path) as con:
+        add_company(con, 2089271, "Honeywell Aerospace")
+        assert find_problems(con) == []
