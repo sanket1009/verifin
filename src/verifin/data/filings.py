@@ -39,7 +39,9 @@ def load_filings(con: duckdb.DuckDBPyConnection, quarter_dirs: list[str]) -> Non
             CAST(strptime(s.period, '%Y%m%d') AS DATE),
             CAST(strptime(s.filed, '%Y%m%d') AS DATE),
             s.prevrpt = '1'
-        FROM read_csv(?, delim = '\t', header = true, quote = '', all_varchar = true) AS s
+        FROM read_csv(
+            ?, delim = '\t', header = true, quote = '"', escape = '"', all_varchar = true
+        ) AS s
         WHERE s.form IN ?
           AND CAST(s.cik AS BIGINT) IN (SELECT cik FROM companies)
         """,

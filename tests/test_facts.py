@@ -104,3 +104,17 @@ def test_company_total_has_empty_segments_and_coreg(tmp_path):
         """
     ).fetchall()
     assert totals == [(Decimal("100118000000.0000"),)]
+
+
+def test_quoted_value_with_tabs_stays_one_column(tmp_path):
+    # The SEC wraps a value that contains tabs in double quotes, so the tabs
+    # do not start new columns (seen in 2022 Q4 and later).
+    segments = "InvestmentIdentifier=Loan A\tFirst Lien\tL + 6.25%;"
+    row = num_row(ALPHABET_10K, "InvestmentOwnedAtCost", f'"{segments}"', "USD", "100.0000")
+    con = duckdb.connect()
+    con.execute("CREATE TABLE filings (adsh VARCHAR PRIMARY KEY)")
+    con.executemany("INSERT INTO filings VALUES (?)", [[adsh] for adsh in FILINGS_ADSH])
+    write_num(tmp_path / "2025q1", [row])
+    load_facts(con, [str(tmp_path / "2025q1")])
+    loaded = con.execute("SELECT segments, value FROM facts").fetchall()
+    assert loaded == [(segments, Decimal("100.0000"))]

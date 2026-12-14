@@ -6,6 +6,7 @@ Run from the project root:
 
 import os
 import sys
+from pathlib import Path
 
 import duckdb
 
@@ -14,7 +15,9 @@ from verifin.data.build import TABLES, build_database, find_problems
 DB_PATH = "data/verifin.duckdb"
 STAGING_PATH = "data/verifin.building.duckdb"
 CSV_PATH = "reference/sp500_constituents_2026-12-08.csv"
-QUARTER_DIRS = ["data/raw/2025q1"]
+QUARTER_DIRS = sorted(str(path) for path in Path("data/raw").glob("20??q?"))
+
+print(f"Building from {len(QUARTER_DIRS)} quarters: {QUARTER_DIRS[0]} to {QUARTER_DIRS[-1]}")
 
 build_database(STAGING_PATH, CSV_PATH, QUARTER_DIRS)
 

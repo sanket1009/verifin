@@ -42,7 +42,9 @@ def load_tags(con: duckdb.DuckDBPyConnection, quarter_dirs: list[str]) -> None:
             t.crdr,
             t.tlabel,
             t.doc
-        FROM read_csv(?, delim = '\t', header = true, quote = '', all_varchar = true) AS t
+        FROM read_csv(
+            ?, delim = '\t', header = true, quote = '"', escape = '"', all_varchar = true
+        ) AS t
         WHERE t.custom = '0'
             OR t.version IN (SELECT adsh FROM filings)
         QUALIFY row_number() OVER (PARTITION BY t.tag, t.version ORDER BY t.doc IS NULL) = 1

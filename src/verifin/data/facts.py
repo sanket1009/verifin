@@ -39,7 +39,9 @@ def load_facts(con: duckdb.DuckDBPyConnection, quarter_dirs: list[str]) -> None:
             n.coreg,
             TRY_CAST(n.value AS DECIMAL(28, 4)),
             n.uom
-        FROM read_csv(?, delim = '\t', header = true, quote = '', all_varchar = true) AS n
+        FROM read_csv(
+            ?, delim = '\t', header = true, quote = '"', escape = '"', all_varchar = true
+        ) AS n
         WHERE n.adsh IN (SELECT adsh FROM filings)
             AND n.uom = 'USD'
         """,

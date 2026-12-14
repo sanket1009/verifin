@@ -19,7 +19,7 @@ def load_line_items(con: duckdb.DuckDBPyConnection, quarter_dirs: list[str]) -> 
             adsh VARCHAR NOT NULL,
             report INTEGER NOT NULL,
             line INTEGER NOT NULL,
-            stmt VARCHAR NOT NULL,
+            stmt VARCHAR,
             inpth BOOLEAN NOT NULL,
             tag VARCHAR NOT NULL,
             version VARCHAR NOT NULL,
@@ -42,7 +42,9 @@ def load_line_items(con: duckdb.DuckDBPyConnection, quarter_dirs: list[str]) -> 
             p.version,
             p.plabel,
             CAST(p.negating AS BOOLEAN)
-        FROM read_csv(?, delim = '\t', header = true, quote = '', all_varchar = true) AS p
+        FROM read_csv(
+            ?, delim = '\t', header = true, quote = '"', escape = '"', all_varchar = true
+        ) AS p
         WHERE p.adsh IN (SELECT adsh FROM filings)
         """,
         [pre_paths],
