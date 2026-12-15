@@ -1,0 +1,7 @@
+concept,rank,formula,note
+revenue,1,RevenueFromContractWithCustomerExcludingAssessedTax,
+revenue,2,Revenues,
+revenue,3,RevenueFromContractWithCustomerIncludingAssessedTax,
+revenue,4,RegulatedAndUnregulatedOperatingRevenue,utilities
+revenue,5,RevenuesNetOfInterestExpense,banks that report a total
+revenue,6,InterestIncomeExpenseNet + NoninterestIncome,banks without a total
