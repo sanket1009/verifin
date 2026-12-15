@@ -1,7 +1,7 @@
 concept,rank,formula,note
-revenue,1,RevenueFromContractWithCustomerExcludingAssessedTax,
-revenue,2,Revenues,
-revenue,3,RevenueFromContractWithCustomerIncludingAssessedTax,
+revenue,1,Revenues,total revenue; some companies report it next to a smaller contract-only number
+revenue,2,RevenueFromContractWithCustomerExcludingAssessedTax,
+revenue,3,RevenueFromContractWithCustomerIncludingAssessedTax,includes excise tax; used only if nothing above
 revenue,4,RegulatedAndUnregulatedOperatingRevenue,utilities
 revenue,5,RevenuesNetOfInterestExpense,banks that report a total
 revenue,6,InterestIncomeExpenseNet + NoninterestIncome,banks without a total
