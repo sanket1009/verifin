@@ -5,3 +5,8 @@ revenue,3,RevenueFromContractWithCustomerIncludingAssessedTax,includes excise ta
 revenue,4,RegulatedAndUnregulatedOperatingRevenue,utilities
 revenue,5,RevenuesNetOfInterestExpense,banks that report a total
 revenue,6,InterestIncomeExpenseNet + NoninterestIncome,banks without a total
+net_income,1,NetIncomeLoss,attributable to the company's shareholders
+net_income,2,ProfitLoss - NetIncomeLossAttributableToNoncontrollingInterest,matches rule 1 in 97% of 2020-2025 company-years
+net_income,3,ProfitLoss - DividendsRedeemableNonControllingInterestsCash,LyondellBasell
+net_income,4,NetIncomeLossAvailableToCommonStockholdersBasic,after preferred dividends; last labelled fallback
+net_income,5,ProfitLoss,only when no outside-owners line is reported
