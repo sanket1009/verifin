@@ -6,6 +6,7 @@ from pathlib import Path
 
 import duckdb
 
+from verifin.data.annual_values import create_annual_values
 from verifin.data.companies import load_companies
 from verifin.data.facts import load_facts
 from verifin.data.filings import load_filings
@@ -38,7 +39,8 @@ def build_database(
     Always starts fresh: if a file already exists at db_path, it is deleted
     and the database is built again from scratch. Companies, cik_predecessors and
     filings load first, because filings needs the first two and facts, tags and
-    line_items keep only rows from filings.
+    line_items keep only rows from filings. The annual_values view is created
+    last, on top of facts, filings and tags.
 
     Args:
         db_path: Path to the DuckDB database file to create.
@@ -56,6 +58,7 @@ def build_database(
         load_tags(con, quarter_dirs)
         load_line_items(con, quarter_dirs)
         load_facts(con, quarter_dirs)
+        create_annual_values(con)
 
 
 def find_problems(con: duckdb.DuckDBPyConnection) -> list[str]:

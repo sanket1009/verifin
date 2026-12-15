@@ -26,6 +26,8 @@ with duckdb.connect(STAGING_PATH) as con:
     for table in TABLES:
         count = con.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
         print(f"{table}: {count:,} rows")
+    count = con.execute("SELECT count(*) FROM annual_values").fetchone()[0]
+    print(f"annual_values (view): {count:,} rows")
     problems = find_problems(con)
 
 if problems:
