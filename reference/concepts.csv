@@ -10,3 +10,4 @@ net_income,2,ProfitLoss - NetIncomeLossAttributableToNoncontrollingInterest,matc
 net_income,3,ProfitLoss - DividendsRedeemableNonControllingInterestsCash,LyondellBasell
 net_income,4,NetIncomeLossAvailableToCommonStockholdersBasic,after preferred dividends; last labelled fallback
 net_income,5,ProfitLoss,only when no outside-owners line is reported
+total_assets,1,Assets,every company with an annual report has it
