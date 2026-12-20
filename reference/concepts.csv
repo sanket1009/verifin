@@ -33,3 +33,5 @@ cost_of_revenue,3,CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortiza
 gross_profit,1,GrossProfit,reported
 gross_profit,2,revenue - cost_of_revenue,computed: matches reported gross profit exactly in 97% of tested company-years
 operating_income,1,OperatingIncomeLoss,not reported by most banks and insurers or by companies that go straight to income before taxes; do not substitute pretax income
+eps,1,EarningsPerShareDiluted,diluted earnings per share in dollars per share; never scale or add to dollar amounts; companies with several share classes report it per class only (ClassOfStock segments in facts)
+eps,2,EarningsPerShareBasicAndDiluted,companies whose basic and diluted EPS are equal
