@@ -27,3 +27,6 @@ cash,1,CashAndCashEquivalentsAtCarryingValue,cash and cash equivalents
 cash,2,Cash,
 cash,3,CashAndDueFromBanks,banks
 cash,4,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,includes restricted cash; the balance sheet cash line for 212 of 311 company-years that use it
+cost_of_revenue,1,CostOfRevenue,
+cost_of_revenue,2,CostOfGoodsAndServicesSold,
+cost_of_revenue,3,CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization,excludes depreciation and amortization
