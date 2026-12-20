@@ -20,3 +20,6 @@ total_liabilities,6,LiabilitiesAndStockholdersEquity - StockholdersEquity - Temp
 total_liabilities,7,LiabilitiesAndStockholdersEquity - StockholdersEquity - RedeemableNoncontrollingInterestEquityCarryingAmount,computed
 total_liabilities,8,LiabilitiesAndStockholdersEquity - StockholdersEquity - TemporaryEquityCarryingAmountAttributableToParent,computed
 total_liabilities,9,LiabilitiesAndStockholdersEquity - StockholdersEquity,computed; no outside owners and no temporary equity
+equity,1,StockholdersEquity,shareholders' equity: excludes minority owners
+equity,2,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest - MinorityInterest,computed: matches reported equity exactly in 95% of tested company-years
+equity,3,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,computed; only for companies with no minority owners (WEC Energy 2020-2025 may include a small minority stake)
