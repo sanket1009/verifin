@@ -23,3 +23,7 @@ total_liabilities,9,LiabilitiesAndStockholdersEquity - StockholdersEquity,comput
 equity,1,StockholdersEquity,shareholders' equity: excludes minority owners
 equity,2,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest - MinorityInterest,computed: matches reported equity exactly in 95% of tested company-years
 equity,3,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,computed; only for companies with no minority owners (WEC Energy 2020-2025 may include a small minority stake)
+cash,1,CashAndCashEquivalentsAtCarryingValue,cash and cash equivalents
+cash,2,Cash,
+cash,3,CashAndDueFromBanks,banks
+cash,4,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,includes restricted cash; the balance sheet cash line for 212 of 311 company-years that use it
