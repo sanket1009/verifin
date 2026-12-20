@@ -35,3 +35,9 @@ gross_profit,2,revenue - cost_of_revenue,computed: matches reported gross profit
 operating_income,1,OperatingIncomeLoss,not reported by most banks and insurers or by companies that go straight to income before taxes; do not substitute pretax income
 eps,1,EarningsPerShareDiluted,diluted earnings per share in dollars per share; never scale or add to dollar amounts; companies with several share classes report it per class only (ClassOfStock segments in facts)
 eps,2,EarningsPerShareBasicAndDiluted,companies whose basic and diluted EPS are equal
+operating_cash_flow,1,NetCashProvidedByUsedInOperatingActivities,
+operating_cash_flow,2,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations,excludes discontinued operations
+capital_spending,1,PaymentsToAcquirePropertyPlantAndEquipment,positive number: cash paid out
+capital_spending,2,PaymentsToAcquireProductiveAssets,can include software and other long-lived assets
+capital_spending,3,PaymentsForCapitalImprovements,mostly REITs; utilities and energy companies often use industry tags not listed here
+free_cash_flow,1,operating_cash_flow - capital_spending,computed: companies do not report it in their financial statements
