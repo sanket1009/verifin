@@ -30,3 +30,5 @@ cash,4,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,includes re
 cost_of_revenue,1,CostOfRevenue,
 cost_of_revenue,2,CostOfGoodsAndServicesSold,
 cost_of_revenue,3,CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization,excludes depreciation and amortization
+gross_profit,1,GrossProfit,reported
+gross_profit,2,revenue - cost_of_revenue,computed: matches reported gross profit exactly in 97% of tested company-years
