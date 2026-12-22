@@ -3,3 +3,6 @@ id,type,question,answer,unit,reason,source
 2,unanswerable,How many shares of common stock did JPMorgan have outstanding at the end of 2023?,,,not_loaded,0000019617-24-000225
 3,unanswerable,How many people did Walmart employ at the end of fiscal 2024?,,,not_loaded,0000104169-24-000056
 4,unanswerable,What will Apple's revenue be in 2030?,,,future,
+5,lookup,What was JPMorgan's total net revenue in 2023?,158104000000,USD,,0000019617-24-000225
+6,lookup,"What was Walmart's total revenue in the fiscal year ended January 31, 2024?",648125000000,USD,,0000104169-24-000056
+7,lookup,What was Coca-Cola's revenue in 2024?,47061000000,USD,,0000021344-25-000011
