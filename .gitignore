@@ -12,6 +12,7 @@ __pycache__/
 
 # Data (downloaded or built locally, never committed)
 /data/
+/playground/
 *.duckdb
 *.duckdb.wal
 
