@@ -28,3 +28,29 @@ id,type,question,answer,unit,reason,source
 27,comparison,"Which had the higher operating margin in 2024 (operating income divided by revenue), Amazon or Meta?",Meta,company,,0001018724-25-000004;0001326801-25-000017
 28,comparison,"Which company's revenue grew by a higher percentage from 2023 to 2024, Coca-Cola or McDonald's?",Coca-Cola,company,,0000021344-25-000011;0000063908-25-000012
 29,comparison,"Which had higher net income attributable to its shareholders in 2024, JPMorgan or Berkshire Hathaway?",Berkshire Hathaway,company,,0000019617-25-000270;0000950170-25-025210
+30,ambiguous,"Which grew more in 2024, JPMorgan or Goldman Sachs?",,,which_metric,0000019617-25-000270;0000886982-25-000005
+31,ambiguous,How much profit did Amazon make in 2024?,,,which_metric,0001018724-25-000004
+32,ambiguous,What was Meta's margin in 2024?,,,which_metric,0001326801-25-000017
+33,ambiguous,"Which is bigger, Walmart or Amazon?",,,which_metric,0000104169-25-000021;0001018724-25-000004
+34,ambiguous,What was Nvidia's revenue in 2024?,,,which_period,0001045810-25-000023
+35,ambiguous,What was Walmart's revenue in 2024?,,,which_period,0000104169-25-000021
+36,ambiguous,What was Johnson's revenue in 2024?,,,which_company,0000200406-25-000038;0000833444-24-000064
+37,ambiguous,What was United's net income in 2024?,,,which_company,0000100517-25-000046;0000731766-25-000063;0001090727-25-000019;0001067701-25-000008
+38,ambiguous,What was Google's operating income in 2024?,,,which_entity,0001652044-25-000014
+39,ambiguous,What were Berkshire's earnings per share in 2024?,,,which_share_class,0000950170-25-025210
+40,unanswerable,"How many people did Microsoft employ on June 30, 2024?",,,not_loaded,0000950170-24-087843
+41,unanswerable,"How many diluted shares did Apple use to calculate earnings per share in the fiscal year ended September 28, 2024?",,,not_loaded,0000320193-24-000123
+42,unanswerable,"How many iPhones did Apple sell in the fiscal year ended September 28, 2024?",,,not_published,0000320193-24-000123
+43,unanswerable,How many Amazon Prime members were there at the end of 2024?,,,not_published,0001018724-25-000004
+44,unanswerable,How many people did JPMorgan employ at the end of 2023?,,,not_loaded,0000019617-24-000225
+45,unanswerable,What was Apple's revenue in the quarter ended December 2024?,,,not_loaded,
+46,unanswerable,What was Apple's net income in fiscal 2010?,,,not_loaded,
+47,unanswerable,What was Toyota's revenue in its fiscal year ended March 2024?,,,not_loaded,
+48,unanswerable,What was Stripe's net income in 2024?,,,not_published,
+49,unanswerable,How much profit did Netflix make from Stranger Things in 2024?,,,not_published,0001065280-25-000044
+50,unanswerable,"Which will have higher net income in 2028, Apple or Microsoft?",,,future,
+51,lookup,What was Alphabet's revenue in 2024?,350018000000,USD,,0001652044-25-000014
+52,lookup,What was Alphabet's operating income in 2024?,112390000000,USD,,0001652044-25-000014
+53,calculated,By what percentage did Alphabet's revenue grow from 2023 to 2024?,13.87,percent,,0001652044-25-000014
+54,calculated,What was Alphabet's operating margin in 2024 (operating income divided by revenue)?,32.11,percent,,0001652044-25-000014
+55,calculated,What was Alphabet's net margin in 2024 (net income divided by revenue)?,28.60,percent,,0001652044-25-000014
