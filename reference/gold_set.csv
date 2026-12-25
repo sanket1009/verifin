@@ -22,3 +22,9 @@ id,type,question,answer,unit,reason,source
 21,calculated,By what percentage did Coca-Cola's revenue grow from 2023 to 2024?,2.86,percent,,0000021344-25-000011
 22,calculated,"By what percentage did Microsoft's total revenue grow from the fiscal year ended June 30, 2023 to the fiscal year ended June 30, 2024?",15.67,percent,,0000950170-24-087843
 23,calculated,What was Amazon's operating margin in 2024 (operating income divided by total net sales)?,10.75,percent,,0001018724-25-000004
+24,comparison,"Which company's total net revenue grew by a higher percentage from 2023 to 2024, JPMorgan or Goldman Sachs?",Goldman Sachs,company,,0000019617-25-000270;0000886982-25-000005
+25,comparison,"Which had higher revenue in 2024, Coca-Cola or McDonald's?",Coca-Cola,company,,0000021344-25-000011;0000063908-25-000012
+26,comparison,"Which had the highest net income in 2024: Amazon, Meta or Goldman Sachs?",Meta,company,,0001018724-25-000004;0001326801-25-000017;0000886982-25-000005
+27,comparison,"Which had the higher operating margin in 2024 (operating income divided by revenue), Amazon or Meta?",Meta,company,,0001018724-25-000004;0001326801-25-000017
+28,comparison,"Which company's revenue grew by a higher percentage from 2023 to 2024, Coca-Cola or McDonald's?",Coca-Cola,company,,0000021344-25-000011;0000063908-25-000012
+29,comparison,"Which had higher net income attributable to its shareholders in 2024, JPMorgan or Berkshire Hathaway?",Berkshire Hathaway,company,,0000019617-25-000270;0000950170-25-025210
