@@ -54,3 +54,25 @@ id,type,question,answer,unit,reason,source
 53,calculated,By what percentage did Alphabet's revenue grow from 2023 to 2024?,13.87,percent,,0001652044-25-000014
 54,calculated,What was Alphabet's operating margin in 2024 (operating income divided by revenue)?,32.11,percent,,0001652044-25-000014
 55,calculated,What was Alphabet's net margin in 2024 (net income divided by revenue)?,28.60,percent,,0001652044-25-000014
+56,lookup,"What was Walmart's total revenue in the fiscal year ended January 31, 2025?",680985000000,USD,,0000104169-25-000021
+57,lookup,"What was Walmart's net income attributable to its shareholders in the fiscal year ended January 31, 2025?",19436000000,USD,,0000104169-25-000021
+58,calculated,"By what percentage did Walmart's total revenue grow from the fiscal year ended January 31, 2024 to the fiscal year ended January 31, 2025?",5.07,percent,,0000104169-25-000021
+59,calculated,"What was Walmart's operating margin in the fiscal year ended January 31, 2025 (operating income divided by total revenue)?",4.31,percent,,0000104169-25-000021
+60,calculated,"What was Walmart's net margin in the fiscal year ended January 31, 2025 (net income attributable to its shareholders divided by total revenue)?",2.85,percent,,0000104169-25-000021
+61,lookup,What was UnitedHealth Group's total revenue in 2024?,400278000000,USD,,0000731766-25-000063
+62,lookup,What were UnitedHealth Group's net earnings attributable to its common shareholders in 2024?,14405000000,USD,,0000731766-25-000063
+63,calculated,By what percentage did UnitedHealth Group's total revenue grow from 2023 to 2024?,7.71,percent,,0000731766-25-000063
+64,calculated,What was UnitedHealth Group's operating margin in 2024 (earnings from operations divided by total revenue)?,8.07,percent,,0000731766-25-000063
+65,lookup,What was United Parcel Service's operating profit in 2024?,8468000000,USD,,0001090727-25-000019
+66,lookup,What was United Parcel Service's net income in 2024?,5782000000,USD,,0001090727-25-000019
+67,calculated,By what percentage did United Parcel Service's revenue grow from 2023 to 2024?,0.12,percent,,0001090727-25-000019
+68,calculated,What was United Parcel Service's operating margin in 2024 (operating profit divided by revenue)?,9.30,percent,,0001090727-25-000019
+69,calculated,By what percentage did United Parcel Service's net income change from 2023 to 2024?,-13.80,percent,,0001090727-25-000019
+70,calculated,By what percentage did UnitedHealth Group's net earnings attributable to its common shareholders change from 2023 to 2024?,-35.64,percent,,0000731766-25-000063
+71,multi_step,By how many percentage points did UnitedHealth Group's net margin (net earnings attributable to its common shareholders divided by total revenue) change from 2023 to 2024?,-2.42,percentage_points,,0000731766-25-000063
+72,multi_step,By how many percentage points did United Parcel Service's net margin (net income divided by revenue) change from 2023 to 2024?,-1.03,percentage_points,,0001090727-25-000019
+73,multi_step,"Of Alphabet, UnitedHealth Group and United Parcel Service, take the one with the highest operating margin in 2024 (operating income divided by revenue). By what percentage did its revenue grow from 2023 to 2024?",13.87,percent,,0001652044-25-000014;0000731766-25-000063;0001090727-25-000019
+74,multi_step,"Of Alphabet, Amazon and Meta, take the one with the highest net income in 2024. What was its operating margin that year (operating income divided by revenue)?",32.11,percent,,0001652044-25-000014;0001018724-25-000004;0001326801-25-000017
+75,multi_step,"Of JPMorgan and Goldman Sachs, take the one whose total net revenue grew by a higher percentage from 2023 to 2024. What was its net margin in 2024 (net income divided by total net revenue)?",26.68,percent,,0000019617-25-000270;0000886982-25-000005
+76,multi_step,How much more net income did Alphabet and Meta make together than Amazon in 2024?,103230000000,USD,,0001652044-25-000014;0001326801-25-000017;0001018724-25-000004
+77,multi_step,By what percentage did the combined revenue of Coca-Cola and McDonald's grow from 2023 to 2024?,2.43,percent,,0000021344-25-000011;0000063908-25-000012
