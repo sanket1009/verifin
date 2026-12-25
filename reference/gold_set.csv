@@ -16,3 +16,9 @@ id,type,question,answer,unit,reason,source
 15,lookup,What was McDonald's total revenue in 2024?,25920000000,USD,,0000063908-25-000012
 16,lookup,"What were Berkshire Hathaway's total assets on December 31, 2024?",1153881000000,USD,,0000950170-25-025210
 17,lookup,"What was Visa's net cash provided by operating activities in the fiscal year ended September 30, 2024?",19950000000,USD,,0001403161-24-000058
+18,calculated,"What was JPMorgan's net margin in 2023 (net income divided by total net revenue)?",31.34,percent,,0000019617-24-000225
+19,calculated,"What was Apple's net margin in the fiscal year ended September 28, 2024 (net income divided by total net sales)?",23.97,percent,,0000320193-24-000123
+20,calculated,"What was Nvidia's gross margin in the fiscal year ended January 26, 2025 (gross profit divided by revenue)?",74.99,percent,,0001045810-25-000023
+21,calculated,By what percentage did Coca-Cola's revenue grow from 2023 to 2024?,2.86,percent,,0000021344-25-000011
+22,calculated,"By what percentage did Microsoft's total revenue grow from the fiscal year ended June 30, 2023 to the fiscal year ended June 30, 2024?",15.67,percent,,0000950170-24-087843
+23,calculated,What was Amazon's operating margin in 2024 (operating income divided by total net sales)?,10.75,percent,,0001018724-25-000004
