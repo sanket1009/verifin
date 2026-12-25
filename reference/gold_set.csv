@@ -76,3 +76,61 @@ id,type,question,answer,unit,reason,source
 75,multi_step,"Of JPMorgan and Goldman Sachs, take the one whose total net revenue grew by a higher percentage from 2023 to 2024. What was its net margin in 2024 (net income divided by total net revenue)?",26.68,percent,,0000019617-25-000270;0000886982-25-000005
 76,multi_step,How much more net income did Alphabet and Meta make together than Amazon in 2024?,103230000000,USD,,0001652044-25-000014;0001326801-25-000017;0001018724-25-000004
 77,multi_step,By what percentage did the combined revenue of Coca-Cola and McDonald's grow from 2023 to 2024?,2.43,percent,,0000021344-25-000011;0000063908-25-000012
+78,lookup,What was Boeing's total revenue in 2024?,66517000000,USD,,0000012927-25-000015
+79,lookup,What was Boeing's operating income or loss in 2024? Give a loss as a negative number.,-10707000000,USD,,0000012927-25-000015
+80,calculated,By what percentage did Boeing's total revenue change from 2023 to 2024?,-14.50,percent,,0000012927-25-000015
+81,calculated,What was Boeing's operating margin in 2024 (operating income or loss divided by total revenue)?,-16.10,percent,,0000012927-25-000015
+82,lookup,What was the net income or loss attributable to Boeing's shareholders in 2024? Give a loss as a negative number.,-11817000000,USD,,0000012927-25-000015
+83,calculated,What was Boeing's net margin in 2024 (net income or loss attributable to its shareholders divided by total revenue)?,-17.77,percent,,0000012927-25-000015
+84,lookup,What was Tesla's gross profit in 2023?,17660000000,USD,,0001628280-24-002390
+85,lookup,What was Tesla's operating income in 2022?,13656000000,USD,,0001628280-24-002390
+86,lookup,What was Tesla's total revenue in 2021?,53823000000,USD,,0001628280-24-002390
+87,lookup,What was Tesla's net income attributable to common stockholders in 2023?,14997000000,USD,,0001628280-24-002390
+88,lookup,What was Netflix's revenue in 2025?,45183036000,USD,,0001065280-26-000034
+89,lookup,What was Netflix's net income in 2024?,8711631000,USD,,0001065280-26-000034
+90,lookup,What was Netflix's operating income in 2023?,6954003000,USD,,0001065280-26-000034
+91,lookup,What was Pfizer's cost of sales in 2022?,34344000000,USD,,0000078003-23-000024
+92,lookup,What was Pfizer's net income attributable to its common shareholders in 2021?,21979000000,USD,,0000078003-23-000024
+93,lookup,"What was Bank of America's total revenue, net of interest expense, in 2022?",94950000000,USD,,0000070858-23-000092
+94,lookup,What was Bank of America's net income in 2021?,31978000000,USD,,0000070858-23-000092
+95,lookup,What was Bank of America's net income in 2020?,17894000000,USD,,0000070858-23-000092
+96,lookup,"What was Costco's total revenue in the fiscal year ended September 1, 2024?",254453000000,USD,,0000909832-24-000049
+97,lookup,"What was the net income attributable to Costco in the fiscal year ended September 3, 2023?",6292000000,USD,,0000909832-24-000049
+98,lookup,"What was Costco's operating income in the fiscal year ended August 28, 2022?",7793000000,USD,,0000909832-24-000049
+99,lookup,"What were ExxonMobil's total assets on December 31, 2024?",453475000000,USD,,0000034088-25-000010
+100,lookup,"How much did ExxonMobil have in cash and cash equivalents on December 31, 2023, not counting restricted cash?",31539000000,USD,,0000034088-25-000010
+101,lookup,"What were ExxonMobil's total liabilities on December 31, 2024?",182869000000,USD,,0000034088-25-000010
+102,lookup,"What was ExxonMobil's share of equity on December 31, 2024, not counting noncontrolling interests?",263705000000,USD,,0000034088-25-000010
+103,calculated,By what percentage did Tesla's total revenue grow from 2022 to 2023?,18.80,percent,,0001628280-24-002390
+104,calculated,What was Tesla's gross margin in 2023 (gross profit divided by total revenue)?,18.25,percent,,0001628280-24-002390
+105,calculated,What was Netflix's operating margin in 2025 (operating income divided by revenue)?,29.49,percent,,0001065280-26-000034
+106,calculated,By what percentage did Pfizer's net income attributable to its common shareholders grow from 2021 to 2022?,42.74,percent,,0000078003-23-000024
+107,calculated,"What was Bank of America's net margin in 2022 (net income divided by total revenue, net of interest expense)?",28.99,percent,,0000070858-23-000092
+108,calculated,By what percentage did Bank of America's net income change from 2021 to 2022?,-13.92,percent,,0000070858-23-000092
+109,calculated,"What was Costco's operating margin in the fiscal year ended September 1, 2024 (operating income divided by total revenue)?",3.65,percent,,0000909832-24-000049
+110,calculated,"What percentage of ExxonMobil's total assets was financed by total liabilities on December 31, 2024 (total liabilities divided by total assets)?",40.33,percent,,0000034088-25-000010
+111,comparison,"Which had higher net income in 2022, Pfizer or Bank of America?",Pfizer,company,,0000078003-23-000024;0000070858-23-000092
+112,comparison,"Which had higher revenue in 2022, Pfizer or Bank of America?",Pfizer,company,,0000078003-23-000024;0000070858-23-000092
+113,comparison,"Which had higher revenue in 2022, Tesla or Pfizer?",Pfizer,company,,0001628280-24-002390;0000078003-23-000024
+114,comparison,"Which had higher operating income in 2023, Tesla or Netflix?",Tesla,company,,0001628280-24-002390;0001065280-26-000034
+115,comparison,"Which had the higher operating margin in 2023 (operating income divided by revenue), Tesla or Netflix?",Netflix,company,,0001628280-24-002390;0001065280-26-000034
+116,comparison,"Which had higher net income in 2023, Tesla or JPMorgan?",JPMorgan,company,,0001628280-24-002390;0000019617-24-000225
+117,comparison,"Which had higher net income in 2024, Netflix or United Parcel Service?",Netflix,company,,0001065280-26-000034;0001090727-25-000019
+118,comparison,"Which had the higher operating margin in 2024 (operating income divided by revenue), UnitedHealth Group or United Parcel Service?",United Parcel Service,company,,0000731766-25-000063;0001090727-25-000019
+119,comparison,"Which had higher revenue in 2024, Alphabet or UnitedHealth Group?",UnitedHealth Group,company,,0001652044-25-000014;0000731766-25-000063
+120,comparison,"Which had higher net income attributable to its shareholders in 2024, Alphabet or Berkshire Hathaway?",Alphabet,company,,0001652044-25-000014;0000950170-25-025210
+121,comparison,"Which had more cash and cash equivalents at the end of its 2024 fiscal year, ExxonMobil or Johnson & Johnson?",Johnson & Johnson,company,,0000034088-25-000010;0000200406-25-000038
+122,comparison,"Which had higher total assets on December 31, 2024, ExxonMobil or Berkshire Hathaway?",Berkshire Hathaway,company,,0000034088-25-000010;0000950170-25-025210
+123,comparison,"Which company's revenue grew by a higher percentage from 2023 to 2024, Alphabet or Netflix?",Netflix,company,,0001652044-25-000014;0001065280-26-000034
+124,comparison,"Which one of these companies had lower revenue in 2024 than in 2023: Boeing, Netflix or United Parcel Service?",Boeing,company,,0000012927-25-000015;0001065280-26-000034;0001090727-25-000019
+125,multi_step,By how many percentage points did Tesla's operating margin (operating income divided by total revenue) change from 2022 to 2023?,-7.58,percentage_points,,0001628280-24-002390
+126,multi_step,By how many percentage points did Netflix's net margin (net income divided by revenue) change from 2023 to 2025?,8.27,percentage_points,,0001065280-26-000034
+127,multi_step,"In which of the years 2020, 2021 and 2022 did Bank of America have its highest net income, and what was its net margin that year (net income divided by total revenue, net of interest expense)? Answer with the margin.",35.88,percent,,0000070858-23-000092
+128,multi_step,What percentage of the increase in ExxonMobil's total assets from the end of 2023 to the end of 2024 was matched by the increase in its total liabilities?,24.74,percent,,0000034088-25-000010
+129,multi_step,"By how many percentage points did Costco's operating margin (operating income divided by total revenue) change from the fiscal year ended September 3, 2023 to the fiscal year ended September 1, 2024?",0.30,percentage_points,,0000909832-24-000049
+130,multi_step,"Of Boeing, United Parcel Service and Netflix, take the one with the highest revenue in 2024. What was its net income that year?",5782000000,USD,,0000012927-25-000015;0001090727-25-000019;0001065280-26-000034
+131,multi_step,"What was the combined net income attributable to shareholders of Alphabet, Berkshire Hathaway and JPMorgan in 2024?",247584000000,USD,,0001652044-25-000014;0000950170-25-025210;0000019617-25-000270
+132,lookup,What was Pfizer's total revenue in 2022?,101175000000,USD,,0000078003-25-000054
+133,lookup,"What was Pfizer's total revenue in 2022, as first reported in its 10-K for 2022?",100330000000,USD,,0000078003-23-000024
+134,lookup,What was Pfizer's total revenue in 2020?,41651000000,USD,,0000078003-23-000024
+135,lookup,"What was Pfizer's total revenue in 2020, as first reported in its 10-K for 2020?",41908000000,USD,,0000078003-21-000038
