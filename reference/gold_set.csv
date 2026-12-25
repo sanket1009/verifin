@@ -6,3 +6,13 @@ id,type,question,answer,unit,reason,source
 5,lookup,What was JPMorgan's total net revenue in 2023?,158104000000,USD,,0000019617-24-000225
 6,lookup,"What was Walmart's total revenue in the fiscal year ended January 31, 2024?",648125000000,USD,,0000104169-24-000056
 7,lookup,What was Coca-Cola's revenue in 2024?,47061000000,USD,,0000021344-25-000011
+8,lookup,"What was Apple's net income in the fiscal year ended September 28, 2024?",93736000000,USD,,0000320193-24-000123
+9,lookup,"What was Microsoft's total revenue in the fiscal year ended June 30, 2024?",245122000000,USD,,0000950170-24-087843
+10,lookup,"What was Nvidia's gross profit in the fiscal year ended January 26, 2025?",97858000000,USD,,0001045810-25-000023
+11,lookup,What was Amazon's operating income in 2024?,68593000000,USD,,0001018724-25-000004
+12,lookup,How much cash did Meta spend on purchases of property and equipment in 2024?,37256000000,USD,,0001326801-25-000017
+13,lookup,What were Goldman Sachs's net earnings in 2024?,14276000000,USD,,0000886982-25-000005
+14,lookup,"How much did Johnson & Johnson have in cash and cash equivalents on December 29, 2024?",24105000000,USD,,0000200406-25-000038
+15,lookup,What was McDonald's total revenue in 2024?,25920000000,USD,,0000063908-25-000012
+16,lookup,"What were Berkshire Hathaway's total assets on December 31, 2024?",1153881000000,USD,,0000950170-25-025210
+17,lookup,"What was Visa's net cash provided by operating activities in the fiscal year ended September 30, 2024?",19950000000,USD,,0001403161-24-000058
