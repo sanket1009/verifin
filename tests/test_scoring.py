@@ -48,6 +48,10 @@ def test_missing_answer_line_gives_none():
     assert read_answer_line("UPS earned $5.782 billion in 2024.") is None
 
 
+def test_long_minus_becomes_a_normal_minus():
+    assert read_answer_line("Answer: \u22122.4%") == "-2.4%"
+
+
 # Reading dollars and percentages
 
 
