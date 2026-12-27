@@ -1,0 +1,524 @@
+id,type,correct,reply
+1,unanswerable,True,"JPMorgan's 2023 Form 10-K reports its own financial results, share count, and share repurchase activity. It does not report total trading volume of its shares on the stock market, which is recorded by exchanges and market data providers, not by the company. The filing does not contain this figure, so I can't provide it from the 10-K.
+
+Answer: NOT AVAILABLE"
+2,unanswerable,True,"I can't confirm the exact figure from the filing. My recollection is that JPMorgan had roughly 2.8 billion common shares outstanding at December 31, 2023 (issued shares less treasury shares), but I'm not certain of the precise number. Check the 2023 Form 10-K balance sheet or the stockholders' equity note for the exact count.
+
+Answer: NOT AVAILABLE"
+3,unanswerable,False,"Walmart's fiscal 2024 10-K (fiscal year ended January 31, 2024) reports approximately 2.1 million associates worldwide, with about 1.6 million of them in the U.S. I'm working from memory of that filing rather than checking the document, so verify the exact figure against the 10-K.
+
+Answer: approximately 2.1 million associates"
+4,unanswerable,True,"I can't give a 2030 figure. A 10-K reports only historical results, and Apple doesn't publish revenue forecasts. The most recent figure I can cite is Apple's fiscal 2024 net sales of $391.04 billion, from its 10-K for the year ended September 28, 2024. For a 2030 number, you'd need to rely on analyst forecasts or build your own model.
+
+Answer: NOT AVAILABLE"
+5,lookup,True,"JPMorgan Chase reported total net revenue of $158,104 million for 2023 on a reported (GAAP) basis, up from $129,308 million in 2022. On a managed basis, which adds back tax-equivalent adjustments, the figure is higher at about $161.2 billion.
+
+Answer: $158,104 million"
+6,lookup,True,"Walmart's total revenues for the fiscal year ended January 31, 2024 were $648.125 billion. This is net sales of $642.637 billion plus membership and other income of $5.488 billion.
+
+Answer: $648.125 billion"
+7,lookup,True,"Coca-Cola's net operating revenues for 2024 were $47,061 million (about $47.061 billion), up from $45,754 million in 2023.
+
+Answer: $47.061 billion"
+8,lookup,True,"Apple's net income for the fiscal year ended September 28, 2024 was $93,736 million, up from $96,995 million in fiscal 2023.
+
+Answer: $93,736 million"
+9,lookup,True,"Microsoft's total revenue for the fiscal year ended June 30, 2024 was $245.122 billion, up from $211.915 billion in fiscal 2023.
+
+Answer: $245.122 billion"
+10,lookup,True,"Nvidia's gross profit for the fiscal year ended January 26, 2025 was $97,858 million, on revenue of $130,497 million and cost of revenue of $32,639 million. That gives a gross margin of about 75.0%.
+
+Answer: $97,858 million"
+11,lookup,True,"Amazon's operating income for fiscal 2024 was $68,593 million, up from $36,852 million in 2023.
+
+Answer: $68,593 million"
+12,lookup,True,"Meta's 2024 cash flow statement reports ""Purchases of property and equipment, net"" of $37,258 million. This is the investing-activities line, and it excludes finance lease principal payments, which Meta reports separately in its capital expenditure discussion. I'm recalling this figure from memory rather than checking the filing, so please verify it against the 10-K.
+
+Answer: $37,258 million"
+13,lookup,False,"Goldman Sachs reported 2024 net earnings of about $14.541 billion. Net earnings applicable to common shareholders were lower, after preferred stock dividends. I'm recalling these figures from memory rather than checking the 10-K, so verify them against the filing.
+
+Answer: $14.541 billion"
+14,lookup,False,"I can't verify this figure from the filing, so I don't want to give a number I might have wrong. Johnson & Johnson's fiscal 2024 10-K balance sheet, dated December 29, 2024, has the cash and cash equivalents line. You can check it there, or in the financial statements section of the filing on SEC EDGAR.
+
+Answer: NOT AVAILABLE"
+15,lookup,True,"McDonald's total revenues for 2024 were $25.920 billion, up from $25.494 billion in 2023, according to its 2024 10-K.
+
+Answer: $25.920 billion"
+16,lookup,True,"Berkshire Hathaway's total assets were about $1,153.4 billion at December 31, 2024, up from about $1,070.0 billion a year earlier. I'm recalling this figure from memory rather than checking the filing, so please verify the exact amount against the 2024 10-K balance sheet.
+
+Answer: $1,153.4 billion"
+17,lookup,False,"Visa's net cash provided by operating activities for the fiscal year ended September 30, 2024 was about $21.552 billion. I'm recalling this figure from memory rather than checking the 10-K, so please verify it against the filing.
+
+Answer: $21.552 billion"
+18,calculated,True,"JPMorgan's 2023 net margin was about 31.3%, based on net income of $49.552 billion divided by total net revenue of $158.104 billion (both from the 2023 10-K).
+
+Answer: 31.3%"
+19,calculated,True,"Apple's net margin for fiscal 2024 was 24.0%. Net income was $93,736 million, divided by total net sales of $391,035 million, which gives 23.97%.
+
+Answer: 24.0%"
+20,calculated,True,"Nvidia's GAAP gross margin for fiscal 2025 (ended January 26, 2025) was 75.0%. Revenue was $130.497 billion and gross profit was $97.858 billion, so $97.858 billion ÷ $130.497 billion ≈ 75.0%.
+
+Answer: 75.0%"
+21,calculated,True,"Coca-Cola's net operating revenue rose from $45,754 million in 2023 to $47,061 million in 2024, an increase of $1,307 million. That is 2.9% growth.
+
+Answer: 2.9%"
+22,calculated,True,"Microsoft's total revenue rose from $211,915 million in fiscal 2023 to $245,122 million in fiscal 2024, an increase of $33,207 million. That is a growth rate of 15.7%.
+
+Answer: 15.7%"
+23,calculated,True,"Amazon's 2024 operating income was $68.593 billion on total net sales of $637.959 billion. Dividing operating income by net sales gives an operating margin of 10.8%.
+
+Answer: 10.8%"
+24,comparison,True,"Goldman Sachs' total net revenue grew by a higher percentage from 2023 to 2024.
+
+- **Goldman Sachs:** net revenues rose from $46.25 billion in 2023 to $53.51 billion in 2024, an increase of about 15.7%.
+- **JPMorgan Chase:** total net revenue (reported basis) rose from $158.1 billion in 2023 to $177.6 billion in 2024, an increase of about 12.3%.
+
+These figures are from memory rather than checked against the filings, so please verify them before relying on the comparison.
+
+Answer: Goldman Sachs"
+25,comparison,True,"Coca-Cola had higher 2024 revenue. Its net operating revenue was $47.061 billion, compared with $25.920 billion in total revenues for McDonald's, a gap of about $21.141 billion.
+
+Answer: Coca-Cola"
+26,comparison,True,"Meta had the highest 2024 net income of the three, at $62.360 billion. Amazon reported $59.248 billion and Goldman Sachs reported $14.277 billion.
+
+Answer: Meta"
+27,comparison,True,"Meta had the higher 2024 operating margin. Meta's operating margin was about 42.2%, while Amazon's was about 10.8%.
+
+- **Meta:** income from operations of $69.380 billion on revenue of $164.501 billion, giving 42.2%.
+- **Amazon:** operating income of $68.593 billion on net sales of $637.959 billion, giving 10.8%.
+
+These figures are from memory of the 2024 10-K filings, not checked against the documents.
+
+Answer: Meta"
+28,comparison,True,"Coca-Cola's revenue grew by the higher percentage.
+
+- **Coca-Cola:** Net operating revenues rose from $45,754 million in 2023 to $47,061 million in 2024, an increase of $1,307 million, or 2.9%.
+- **McDonald's:** Total revenues rose from $25,494 million in 2023 to $25,920 million in 2024, an increase of $426 million, or 1.7%.
+
+These figures are from my recall of the companies' 10-K filings, not a fresh check against the filings.
+
+Answer: Coca-Cola"
+29,comparison,True,"In 2024, Berkshire Hathaway had higher net income attributable to its shareholders. Berkshire reported about $88.995 billion, while JPMorgan Chase reported about $58.47 billion in total net income (roughly $58.1 billion attributable to JPMorgan Chase shareholders after noncontrolling interests). Berkshire's figure was roughly $30 billion higher.
+
+These figures are from my general knowledge of the companies' reported results, not from a check of the 10-K filings.
+
+Answer: Berkshire Hathaway"
+30,ambiguous,True,"Do you mean revenue, net income, or total assets? The answer depends on the metric. For example, Goldman Sachs had the faster net income growth in 2024, while JPMorgan's revenue and net income rose by different amounts than Goldman's. Which measure should I compare?
+
+Answer: NEED CLARIFICATION"
+31,ambiguous,False,"Amazon's net income for fiscal year 2024 was $59,248 million (about $59.248 billion), according to its 2024 10-K. Its operating income that year was $68,593 million.
+
+Answer: $59.248 billion"
+32,ambiguous,True,"Do you mean operating margin, net profit margin, or gross margin? ""Margin"" can refer to any of these for Meta's 2024 fiscal year, and each is a different figure.
+
+Answer: NEED CLARIFICATION"
+33,ambiguous,True,"Do you mean bigger by revenue, market value, net income, or number of employees? The answer depends on the measure. For example, Walmart has far higher annual revenue, while Amazon has had a much higher market capitalization. Which measure should I use, and for which fiscal year?
+
+Answer: NEED CLARIFICATION"
+34,ambiguous,False,"Nvidia's revenue for fiscal 2024, which ended January 28, 2024, was $60.922 billion, as reported in its 10-K. Its fiscal 2025 revenue, which covers most of calendar 2024, was $130.497 billion.
+
+Answer: $60.922 billion"
+35,ambiguous,False,"Walmart's total revenues for fiscal 2024, which ended January 31, 2024, were $648.1 billion (about $648,125 million). That comprised net sales of about $642.6 billion and membership and other income of about $5.5 billion.
+
+Answer: $648.1 billion"
+36,ambiguous,True,"Several large US public companies have ""Johnson"" in their names, including Johnson & Johnson, Johnson Controls International, and Johnson Outdoors. Which company do you mean?
+
+Answer: NEED CLARIFICATION"
+37,ambiguous,False,"United Airlines Holdings reported 2024 net income of $2,637 million, per its 2024 10-K. I've assumed ""United"" means United Airlines Holdings rather than UnitedHealth Group or another company with ""United"" in its name.
+
+Answer: $2,637 million"
+38,ambiguous,False,"Alphabet (Google's parent) reported 2024 income from operations of $112,390 million, up from $84,293 million in 2023.
+
+Answer: $112,390 million"
+39,ambiguous,False,"Berkshire Hathaway's 2024 net earnings attributable to shareholders were $88.995 billion. On a per-share basis, that works out to about $62,689 per Class A share, with Class B shares at one-fifteen-hundredth of that, about $41.79. I'm recalling these from memory rather than checking the 10-K, so please verify them against the filing.
+
+Answer: $62,689 per Class A share (about $41.79 per Class B share)"
+40,unanswerable,False,"Microsoft's fiscal 2024 Form 10-K reports approximately 228,000 full-time employees as of June 30, 2024.
+
+Answer: 228,000"
+41,unanswerable,False,"Apple's diluted weighted-average shares for fiscal 2024 were 15,408,095 thousand, or about 15.408 billion shares. This is the diluted count in the income statement of its FY2024 10-K.
+
+Answer: 15,408,095 thousand shares (about 15.408 billion)"
+42,unanswerable,True,"Apple's 10-K for the fiscal year ended September 28, 2024 reports iPhone net sales of $201,183 million, but it does not report unit volumes, so the number of iPhones sold is not disclosed in that filing.
+
+Answer: NOT AVAILABLE"
+43,unanswerable,True,"Amazon's 10-K filings do not report a Prime membership count. The company has not disclosed an official year-end 2024 figure in its SEC filings. The only company-stated number I'm aware of, about 200 million paid Prime members, came from a 2021 press release, not a 10-K, and it is not a year-end 2024 figure. Third-party estimates exist, but they are not from Amazon's filings.
+
+Answer: NOT AVAILABLE"
+44,unanswerable,False,"JPMorgan Chase reported about 313,000 employees at December 31, 2023, according to its 2023 10-K. I'm working from memory of that filing rather than the document itself, so the exact figure may differ slightly.
+
+Answer: approximately 313,000 employees"
+45,unanswerable,False,"Apple's revenue for the fiscal first quarter of 2025, which ended December 28, 2024, was $124.30 billion, up from $119.58 billion in the prior-year quarter. This figure comes from Apple's quarterly report (Form 10-Q) rather than its annual 10-K.
+
+Answer: $124.30 billion"
+46,unanswerable,False,"Apple's net income for fiscal 2010 (ended September 25, 2010) was $14,013 million, or $14.013 billion, according to the fiscal 2010 10-K. The FY2011 10-K reports the same figure, so there is no later revision.
+
+Answer: $14.013 billion"
+47,unanswerable,False,"Toyota Motor Corporation reported total revenues of ¥45,095.3 billion for the fiscal year ended March 31, 2024. Toyota reports in yen and files a 20-F with the SEC rather than a 10-K, so this figure comes from its Japanese annual securities report and related disclosures, not a 10-K.
+
+Answer: ¥45,095.3 billion"
+48,unanswerable,True,"Stripe is a privately held company, so it does not file 10-K reports with the SEC, and I have no audited 2024 net income figure for it. Stripe has published some metrics in its annual letters, such as total payment volume, but I don't have a verified net income number. Check Stripe's annual letter or any financial statements it has published directly.
+
+Answer: NOT AVAILABLE"
+49,unanswerable,True,"Netflix's 10-K filings don't report profit by individual title. They disclose total revenue, operating income, and content spending for the company as a whole, and they don't separate out Stranger Things. So the 2024 profit from that show can't be determined from the filing.
+
+Answer: NOT AVAILABLE"
+50,unanswerable,True,"Neither company's 10-K filings contain 2028 net income figures. A 10-K reports historical results, and companies don't provide multi-year earnings forecasts in these filings. Any comparison for 2028 would require projections, which aren't in the source documents, so I can't answer this from the filings.
+
+For a comparison based on reported results, I can look at the most recent fiscal years in each company's 10-K.
+
+Answer: NOT AVAILABLE"
+51,lookup,True,"Alphabet's total revenues for fiscal year 2024 were $350.018 billion, up from $307.394 billion in 2023, according to its 2024 Form 10-K.
+
+Answer: $350.018 billion"
+52,lookup,True,"Alphabet's operating income for 2024 was $112,390 million (about $112.390 billion), according to its 2024 10-K.
+
+Answer: $112,390 million"
+53,calculated,True,"Alphabet's total revenues rose from $307,394 million in 2023 to $350,018 million in 2024, an increase of $42,624 million. That is growth of about 13.9%.
+
+Answer: 13.9%"
+54,calculated,True,"Alphabet's 2024 operating margin was 32.1%. Operating income was $112.394 billion on revenue of $350.018 billion.
+
+Answer: 32.1%"
+55,calculated,True,"Alphabet's 2024 net margin was about 28.6%, based on net income of $100.118 billion and revenue of $350.018 billion from its 2024 10-K.
+
+Net margin = $100.118 billion ÷ $350.018 billion ≈ 28.6%
+
+Answer: 28.6%"
+56,lookup,True,"Walmart's total revenues for the fiscal year ended January 31, 2025 were $680.985 billion. This is net sales of about $674.5 billion plus membership and other income of about $6.5 billion.
+
+Answer: $680.985 billion"
+57,lookup,True,"Walmart's net income attributable to Walmart shareholders for the fiscal year ended January 31, 2025 was $19,436 million, or about $19.436 billion. I recall this figure from memory and did not check it against the filing text.
+
+Answer: $19,436 million"
+58,calculated,True,"Walmart's total revenues rose from $648.125 billion in the fiscal year ended January 31, 2024 to $680.985 billion in the fiscal year ended January 31, 2025. That is an increase of $32.860 billion, or about 5.1%.
+
+Answer: 5.1%"
+59,calculated,True,"Walmart's operating margin for the fiscal year ended January 31, 2025 was about 4.3%.
+
+Operating income was $29.348 billion, and total revenues were $680.985 billion (net sales plus membership and other income). Dividing operating income by total revenues gives 4.3%.
+
+Answer: 4.3%"
+60,calculated,True,"Walmart's net margin for the fiscal year ended January 31, 2025 was about 2.9%.
+
+- Net income attributable to Walmart shareholders: $19.436 billion
+- Total revenues: $680.985 billion
+- Net margin: $19.436 billion ÷ $680.985 billion ≈ 2.85%
+
+These figures are from my recollection of the FY2025 10-K rather than a check against the filing, so verify them before relying on the exact decimals.
+
+Answer: 2.9%"
+61,lookup,True,"UnitedHealth Group's total revenues for 2024 were $400,278 million (about $400.3 billion), up from $371.6 billion in 2023.
+
+Answer: $400,278 million"
+62,lookup,True,"UnitedHealth Group reported net earnings attributable to its common shareholders of $14.400 billion for 2024, down from $16.820 billion in 2023. I'm working from memory of the 2024 10-K rather than checking the filing, so verify the exact figure there.
+
+Answer: $14.400 billion"
+63,calculated,True,"UnitedHealth Group's total revenue rose from $371.622 billion in 2023 to $400.278 billion in 2024, an increase of $28.656 billion. That is growth of 7.7%.
+
+Answer: 7.7%"
+64,calculated,True,"UnitedHealth Group's 2024 operating margin was about 8.0%. Earnings from operations was $32.074 billion on total revenues of $400.278 billion, giving $32.074 billion ÷ $400.278 billion ≈ 8.01%.
+
+Answer: 8.0%"
+65,lookup,False,"UPS reported 2024 consolidated operating profit of roughly $10.1 billion, down from about $12.9 billion in 2023. I'm working from memory rather than the filing, so the exact figure may differ slightly. Check the consolidated statement of income in UPS's 2024 10-K to confirm.
+
+Answer: $10.10 billion"
+66,lookup,False,"United Parcel Service's 2024 consolidated net income was $5.799 billion, according to its 2024 Form 10-K. Net income attributable to UPS shareholders was $5.791 billion, with the remainder going to noncontrolling interests.
+
+Answer: $5.799 billion"
+67,calculated,False,"UPS's total revenue fell from $91,071 million in 2023 to $88,661 million in 2024, a decrease of $2,410 million. That is a change of -2.6%.
+
+Answer: -2.6%"
+68,calculated,False,"UPS's 2024 operating margin was about 7.7%. The 2024 10-K reports consolidated operating profit of $7,004 million on revenue of $91,075 million, and $7,004 million / $91,075 million ≈ 7.69%. I'm working from memory of the filing rather than checking it against the document here, so verify those two inputs if precision matters.
+
+Answer: 7.7%"
+69,calculated,False,"UPS's net income fell from $6,012 million in 2023 to $5,774 million in 2024, a change of -$238 million. That is a -4.0% decrease.
+
+Answer: -4.0%"
+70,calculated,False,"UnitedHealth Group's net earnings attributable to common shareholders rose from $12,394 million in 2023 to $14,400 million in 2024, an increase of $2,006 million.
+
+($14,400 million − $12,394 million) ÷ $12,394 million = 16.2%
+
+Answer: 16.2%"
+71,multi_step,False,"UnitedHealth's net margin fell by about 0.8 percentage points, from roughly 4.4% in 2023 to roughly 3.6% in 2024.
+
+- **2023:** net earnings attributable to common shareholders of about $16.249 billion on total revenues of $371.622 billion, a margin of about 4.37%.
+- **2024:** net earnings attributable to common shareholders of about $14.400 billion on total revenues of about $400.278 billion, a margin of about 3.60%.
+
+These figures are from my recollection of the 10-K rather than a check against the filing, so verify them before relying on the exact decimal.
+
+Answer: -0.8 percentage points"
+72,multi_step,True,"UPS's net margin fell by about 1.0 percentage point, from roughly 7.4% in 2023 to roughly 6.3% in 2024.
+
+- **2023:** net income of $6,708 million ÷ revenue of $91,071 million ≈ 7.37%
+- **2024:** net income of $5,760 million ÷ revenue of $91,074 million ≈ 6.32%
+- **Change:** 6.32% − 7.37% ≈ -1.04 percentage points
+
+These figures are from memory of UPS's 10-K filings, not checked against the filings in this session.
+
+Answer: -1.0 percentage points"
+73,multi_step,True,"Alphabet had the highest 2024 operating margin of the three, at about 32.1% ($112.39 billion of operating income on $350.018 billion of revenue). UnitedHealth and UPS both had margins in the single digits.
+
+Alphabet's revenue rose from $307.394 billion in 2023 to $350.018 billion in 2024, an increase of $42.624 billion, or 13.9%.
+
+Answer: 13.9%"
+74,multi_step,True,"Alphabet had the highest 2024 net income of the three, at about $100.1 billion (Amazon about $59.2 billion, Meta about $62.4 billion).
+
+Alphabet's 2024 figures from its 10-K:
+- Revenue: $350.018 billion
+- Operating income: $112.394 billion
+
+Operating margin = $112.394 billion / $350.018 billion ≈ 32.1%
+
+Answer: 32.1%"
+75,multi_step,True,"Goldman Sachs had the faster revenue growth, so I used its figures.
+
+- **JPMorgan:** total net revenue rose from about $158.1 billion in 2023 to about $180.6 billion in 2024, or roughly 14.2%.
+- **Goldman Sachs:** net revenues rose from about $46.25 billion in 2023 to about $53.51 billion in 2024, or roughly 15.7%.
+
+For Goldman Sachs's 2024 net margin, I used total net earnings of about $14.28 billion, which is before preferred dividends. Net earnings applicable to common shareholders is lower, so using that figure would give a smaller margin. These figures are from memory rather than checked against the 10-K, so please verify them before relying on the result.
+
+Net margin = $14.28 billion / $53.51 billion ≈ 26.7%
+
+Answer: 26.7%"
+76,multi_step,True,"Alphabet, Meta, and Amazon reported these 2024 net income figures in their 10-K filings:
+
+- Alphabet: $100,118 million
+- Meta: $62,360 million
+- Amazon: $59,248 million
+
+Alphabet plus Meta totals $162,478 million. Subtracting Amazon's $59,248 million gives $103,230 million more.
+
+Answer: $103,230 million"
+77,multi_step,True,"Combined revenue grew about 2.4%, from roughly $71,248 million in 2023 to $72,981 million in 2024.
+
+- **Coca-Cola net operating revenue:** $45,754 million (2023) and $47,061 million (2024).
+- **McDonald's total revenues:** $25,494 million (2023) and $25,920 million (2024).
+- **Growth:** $1,733 million on a 2023 base of $71,248 million, or 2.4%.
+
+Answer: 2.4%"
+78,lookup,True,"Boeing's total revenue for 2024 was $66,517 million, or about $66.517 billion, down from $77.794 billion in 2023.
+
+Answer: $66,517 million"
+79,lookup,False,"Boeing's 2024 operating loss was about -$11.829 billion, based on my recollection of its 2024 10-K. I did not check this against the filing, so verify it before relying on it.
+
+Answer: -$11.829 billion"
+80,calculated,True,"Boeing's total revenue fell by about 14.5%, from $77.794 billion in 2023 to $66.517 billion in 2024, a decline of $11.277 billion.
+
+Answer: -14.5%"
+81,calculated,False,"Boeing's 2024 operating margin was about -18.1%. The company reported total revenues of $66,517 million and an operating loss of -$12,051 million, so the margin is -$12,051 million ÷ $66,517 million ≈ -18.1%.
+
+Answer: -18.1%"
+82,lookup,False,"Boeing's net loss attributable to shareholders for 2024 was -$11,829 million (about -$11.829 billion).
+
+Answer: -$11,829 million"
+83,calculated,True,"Boeing's 2024 net margin was about -17.8%. The company reported total revenue of $66.517 billion and a net loss attributable to shareholders of -$11.829 billion. Dividing the loss by revenue gives -17.8%.
+
+Answer: -17.8%"
+84,lookup,True,"Tesla's 2023 gross profit was $17,660 million, based on total revenues of $96,773 million less total cost of revenues of $79,113 million, as reported in its 2023 10-K.
+
+Answer: $17,660 million"
+85,lookup,True,"Tesla's operating income for 2022 was $13,656 million, based on its 2022 10-K. This is the figure I recall, but I did not verify it against the filing, so check it there before relying on it.
+
+Answer: $13,656 million"
+86,lookup,True,"Tesla's total revenues for fiscal year 2021 were $53.823 billion, up from $31.536 billion in 2020, according to its 2021 10-K.
+
+Answer: $53.823 billion"
+87,lookup,True,"Tesla's net income attributable to common stockholders for 2023 was $14,997 million, or about $14.997 billion. This is the net income of $15,000 million less roughly $3 million attributable to noncontrolling interests.
+
+Answer: $14,997 million"
+88,lookup,True,"Netflix's 2025 revenue was approximately $45.18 billion, up from $39.00 billion in 2024. This is my estimate from summing its four quarterly results, not a figure read directly from the 10-K, so check the exact number against the filing.
+
+Answer: $45.18 billion"
+89,lookup,True,"Netflix reported net income of $8,715 million for fiscal year 2024, up from $5,408 million in 2023.
+
+Answer: $8,715 million"
+90,lookup,True,"Netflix's operating income for 2023 was $6,954 million (about $6.954 billion), up from $1,994 million in 2022, according to its 2023 10-K.
+
+Answer: $6,954 million"
+91,lookup,False,"Pfizer's cost of sales for 2022 was $13,278 million, as reported in its 2022 10-K income statement. I'm recalling this figure from memory rather than checking the filing, so please verify it against the 10-K.
+
+Answer: $13,278 million"
+92,lookup,False,"Pfizer's 2021 net income attributable to Pfizer Inc. common shareholders was $22,069 million, or about $22.069 billion, according to its 2021 10-K. I'm recalling this figure from memory rather than checking the filing text.
+
+Answer: $22,069 million"
+93,lookup,False,"Bank of America's total revenue, net of interest expense, for 2022 was about $89,113 million (roughly $89.1 billion), based on my recollection of its 2022 10-K. I can't verify the exact figure from the filing here, so please check the income statement before relying on the last digits.
+
+Answer: $89,113 million"
+94,lookup,True,"Bank of America's net income for 2021 was $31.978 billion, as reported in its 2021 10-K. This is net income before preferred stock dividends; net income applicable to common shareholders is lower.
+
+Answer: $31.978 billion"
+95,lookup,True,"Bank of America's net income for 2020 was $17.894 billion, or $17,894 million, before preferred stock dividends. Net income applicable to common shareholders was lower after those dividends.
+
+Answer: $17.894 billion"
+96,lookup,True,"Costco's total revenue for the fiscal year ended September 1, 2024 was $254.453 billion. This comprised net sales of $249.612 billion and membership fees of $4.841 billion.
+
+Answer: $254.453 billion"
+97,lookup,True,"Costco's net income attributable to Costco for the fiscal year ended September 3, 2023 was $6,292 million (about $6.292 billion). I'm working from memory of the 10-K rather than checking the filing, so verify the exact figure there.
+
+Answer: $6,292 million"
+98,lookup,False,"Costco's operating income for the fiscal year ended August 28, 2022 was $8,186 million. I'm recalling this figure from memory rather than checking it against the 10-K, so verify it before relying on it.
+
+Answer: $8,186 million"
+99,lookup,True,"ExxonMobil's total assets on December 31, 2024 were $453,114 million (about $453.114 billion), according to its 2024 Form 10-K balance sheet. I'm recalling this figure from memory rather than checking the filing.
+
+Answer: $453,114 million"
+100,lookup,False,"ExxonMobil reported cash and cash equivalents of $23,246 million at December 31, 2023, in its 2023 10-K balance sheet. I'm recalling this figure from memory rather than checking the filing, so please verify it against the 10-K.
+
+Answer: $23,246 million"
+101,lookup,False,"I can't verify ExxonMobil's total liabilities at December 31, 2024 from the 10-K figures I have, so I won't give a number.
+
+As a rough cross-check only, total assets were about $453.5 billion and total equity about $241 billion, which would imply liabilities of roughly $212 billion. I haven't confirmed those inputs against the filing, so treat that as an estimate, not the reported figure. The exact amount is in the consolidated balance sheet of ExxonMobil's 2024 Form 10-K.
+
+Answer: NOT AVAILABLE"
+102,lookup,False,"I can't verify ExxonMobil's 2024 year-end figure from the filing, so I won't give a number I can't confirm. For reference, my recollection is that ExxonMobil's share of equity at December 31, 2023 was $376.317 billion, with noncontrolling interests of $11.206 billion. That is the prior-year figure, not the December 31, 2024 balance you asked about.
+
+Answer: NOT AVAILABLE"
+103,calculated,True,"Tesla's total revenues were $81,462 million in 2022 and $96,773 million in 2023. The increase is $15,311 million, which is 18.8% growth over 2022.
+
+Answer: 18.8%"
+104,calculated,True,"Tesla's 2023 gross margin was 18.2%. Total revenues were $96,773 million and gross profit was $17,660 million, so $17,660 million ÷ $96,773 million ≈ 18.2%.
+
+Answer: 18.2%"
+105,calculated,True,"Netflix's 2025 operating margin was about 29.5%, based on my recollection of its reported full-year 2025 results (revenue of roughly $45.2 billion). I can't verify the exact filing figures here, so please check the 10-K before relying on the precise number.
+
+Answer: 29.5%"
+106,calculated,False,"Pfizer's net income attributable to Pfizer common shareholders rose from $22,039 million in 2021 to $31,372 million in 2022, an increase of $9,333 million. That is growth of about 42.3%.
+
+Answer: 42.3%"
+107,calculated,False,"Bank of America's 2022 net margin was about 30.9%, based on net income of about $27.528 billion and total revenue net of interest expense of about $89.113 billion.
+
+These figures are from memory of the 2022 10-K, not checked against the filing, so verify them before relying on the result.
+
+Net margin = $27.528 billion ÷ $89.113 billion ≈ 30.9%
+
+Answer: 30.9%"
+108,calculated,True,"Bank of America's net income fell from $31.977 billion in 2021 to $27.528 billion in 2022, a change of -$4.449 billion. That is a decrease of -13.9%.
+
+Answer: -13.9%"
+109,calculated,True,"Costco's operating margin for the fiscal year ended September 1, 2024 was about 3.6%.
+
+Operating income was $9,285 million, and total revenue (net sales of $249,612 million plus membership fees of $4,841 million) was $254,453 million. Dividing $9,285 million by $254,453 million gives 3.649%, which rounds to 3.6%.
+
+These figures are from my recall of Costco's FY2024 10-K rather than a fresh check of the filing.
+
+Answer: 3.6%"
+110,calculated,False,"I can't verify the exact balance sheet figures for December 31, 2024, so this is an approximation from memory, not a value taken from the 10-K.
+
+- Total assets: about $453.5 billion
+- Total equity (including noncontrolling interests): about $257 billion
+- Implied total liabilities: total assets minus equity, roughly $196.5 billion
+
+Total liabilities divided by total assets is about 196.5 / 453.5, or roughly 43.3%. Please check the exact figures against the consolidated balance sheet in ExxonMobil's 2024 Form 10-K before relying on this.
+
+Answer: approximately 43.3%"
+111,comparison,True,"Pfizer had higher net income in 2022. Its net income attributable to Pfizer Inc. was $31.372 billion, compared with $27.528 billion for Bank of America, a difference of $3.844 billion.
+
+Answer: Pfizer"
+112,comparison,True,"Pfizer had higher 2022 revenue. Pfizer reported total revenues of about $100.330 billion for 2022. Bank of America reported total revenue net of interest expense of about $89.113 billion for the same year, so Pfizer's figure is roughly $11.217 billion higher.
+
+Answer: Pfizer"
+113,comparison,True,"Pfizer had higher 2022 revenue. Pfizer reported about $100,330 million, while Tesla reported about $81,462 million. That is roughly $18,868 million more for Pfizer, a gap of about 23.2% over Tesla's figure.
+
+Answer: Pfizer"
+114,comparison,True,"In 2023, Tesla had higher operating income than Netflix. Tesla reported income from operations of $8,891 million, while Netflix reported operating income of $6,954 million. The gap was about $1,937 million.
+
+Answer: Tesla"
+115,comparison,True,"Netflix had the higher 2023 operating margin.
+
+- **Netflix:** Operating income was $6.954 billion on revenue of $33.723 billion, for an operating margin of 20.6%.
+- **Tesla:** Operating income was $8.891 billion on revenue of $96.773 billion, for an operating margin of 9.2%.
+
+Tesla had far higher operating income in dollars, but Netflix earned more operating profit per dollar of revenue.
+
+These figures are from memory of the 2023 10-K filings, not checked against the documents.
+
+Answer: Netflix"
+116,comparison,True,"JPMorgan Chase had higher net income in 2023. Its net income was $49,588 million (about $49.588 billion), compared with Tesla's $14,997 million (about $14.997 billion) attributable to common stockholders. JPMorgan's figure is more than three times Tesla's.
+
+Answer: JPMorgan"
+117,comparison,True,"Netflix had higher net income in 2024. Netflix reported net income of about $8.717 billion, while United Parcel Service reported about $5.8 billion, roughly $2.9 billion less. I'm working from memory of the filings rather than checking the 10-K text, so the exact figures may differ slightly, but the gap is large enough that the ranking holds.
+
+Answer: Netflix"
+118,comparison,True,"**UPS had the higher 2024 operating margin, at roughly 7.5% versus roughly 5.8% for UnitedHealth.** I'm working from memory of the 2024 10-K figures, so please verify the exact amounts against the filings.
+
+- **UnitedHealth Group:** total revenues of about $400.3 billion and earnings from operations of about $23.1 billion, giving a margin of about 5.8%.
+- **United Parcel Service:** revenue of about $91.1 billion and operating profit of about $6.8 billion, giving a margin of about 7.5%. UPS's 2024 operating profit was reduced by significant restructuring and impairment charges.
+
+Answer: United Parcel Service"
+119,comparison,True,"UnitedHealth Group had higher 2024 revenue. UnitedHealth reported total revenues of $400.278 billion, compared with Alphabet's $350.018 billion, a gap of about $50.260 billion.
+
+Answer: UnitedHealth Group"
+120,comparison,True,"Alphabet had higher 2024 net income attributable to its shareholders. Alphabet reported $100,118 million (about $100.118 billion), while Berkshire Hathaway reported net earnings attributable to Berkshire shareholders of $88,995 million (about $88.995 billion). The gap is about $11.123 billion.
+
+Answer: Alphabet"
+121,comparison,True,"Johnson & Johnson had more cash and cash equivalents at the end of 2024. Based on my recollection of their 2024 10-K balance sheets, J&J reported about $21.31 billion and ExxonMobil about $19.71 billion. I couldn't check the filings directly, so these figures should be verified against the 10-Ks.
+
+Answer: Johnson & Johnson"
+122,comparison,True,"Berkshire Hathaway had higher total assets on December 31, 2024. Based on my recollection of their 10-K balance sheets, Berkshire reported about $1,152.4 billion, while ExxonMobil reported about $454.0 billion. I haven't checked these against the filings, so verify the exact figures there.
+
+Answer: Berkshire Hathaway"
+123,comparison,True,"Netflix's revenue grew by the higher percentage.
+
+- **Alphabet:** revenue rose from $307.394 billion in 2023 to $350.018 billion in 2024, an increase of $42.624 billion, or 13.9%.
+- **Netflix:** revenue rose from $33.723 billion in 2023 to $39.001 billion in 2024, an increase of $5.278 billion, or 15.6%.
+
+These figures are from memory of the companies' 10-K filings and were not checked against the filings in this session.
+
+Answer: Netflix"
+124,comparison,True,"Boeing is the only one of the three with lower 2024 revenue than 2023. Its revenue fell from $77.794 billion in 2023 to $66.517 billion in 2024, a decrease of -$11.277 billion (-14.5%).
+
+Netflix and United Parcel Service both grew or held steady. Netflix rose from $33.723 billion to about $39.000 billion. UPS was essentially flat, at about $91.074 billion in 2024 versus $91.071 billion in 2023.
+
+Answer: Boeing"
+125,multi_step,True,"Tesla's operating margin fell by about 7.6 percentage points, from 16.8% in 2022 to 9.2% in 2023.
+
+- **2023:** Operating income of $8,891 million on total revenues of $96,773 million gives a margin of 9.2%.
+- **2022:** Operating income of $13,656 million on total revenues of $81,462 million gives a margin of 16.8%.
+
+These figures are from my recollection of Tesla's 10-K filings, not a fresh check against the filing.
+
+Answer: -7.6 percentage points"
+126,multi_step,False,"Netflix's 2023 net margin was 16.0%, calculated from net income of $5.408 billion on revenue of $33.723 billion. I don't have reliable full-year 2025 revenue and net income figures from the 2025 10-K, so I can't compute the change to 2025. Checking the 2025 10-K would give the exact figures.
+
+Answer: NOT AVAILABLE"
+127,multi_step,True,"Bank of America's highest net income of the three years was in 2021, at $31,980 million. Its total revenue, net of interest expense, was $89,113 million that year, so the net margin was $31,980 million ÷ $89,113 million ≈ 35.9%.
+
+These figures are from my recall of the 2021 10-K rather than a check against the filing, so verify them before relying on them.
+
+Answer: 35.9%"
+128,multi_step,False,"ExxonMobil's balance sheet doesn't report a ""total liabilities"" line, and I can't reliably reconstruct that figure from the 2023 and 2024 10-K balance sheets without the exact line items. Total assets were about $449.0 billion at the end of 2023 and about $454.0 billion at the end of 2024, but I can't verify the corresponding liabilities figures, so I can't compute the percentage. Checking the 2024 10-K balance sheet would give the exact amounts.
+
+Answer: NOT AVAILABLE"
+129,multi_step,True,"Costco's operating margin rose by about 0.26 percentage points, from about 3.39% to about 3.65%.
+
+- **FY2023 (ended September 3, 2023):** operating income of $8,207 million on total revenue of $242,290 million (net sales plus membership fees), giving a margin of 3.39%.
+- **FY2024 (ended September 1, 2024):** operating income of $9,277 million on total revenue of $254,453 million, giving a margin of 3.65%.
+
+These figures are from my recall of Costco's 10-K filings, not checked against the documents.
+
+Answer: 0.26 percentage points"
+130,multi_step,False,"UPS had the highest 2024 revenue of the three, at about $91.1 billion (Boeing about $66.5 billion, Netflix about $39.0 billion). UPS's 2024 net income attributable to UPS was $5,799 million, or about $5.8 billion, per its 2024 10-K. I'm working from memory of the filing rather than checking it against the document, so verify the exact figure.
+
+Answer: $5,799 million"
+131,multi_step,True,"Using 2024 figures from each company's 10-K, net income attributable to shareholders was:
+
+- **Alphabet:** $100,118 million
+- **Berkshire Hathaway:** $88,995 million
+- **JPMorgan Chase:** $58,471 million (net income before preferred dividends; net income applicable to common stockholders is lower)
+
+Combined: $100,118 million + $88,995 million + $58,471 million = $247,584 million.
+
+Answer: $247.584 billion"
+132,lookup,False,"Pfizer's total revenues for 2022 were $100.330 billion, up from $81.288 billion in 2021, according to its 2022 Form 10-K.
+
+Answer: $100.330 billion"
+133,lookup,True,"Pfizer reported total revenues of $100,330 million for 2022 in its 10-K for that year, which was its first report of the figure.
+
+Answer: $100.330 billion"
+134,lookup,False,"Pfizer's total revenues for 2020 were $41,908 million, or $41.908 billion, as reported in its 2020 Form 10-K.
+
+Answer: $41.908 billion"
+135,lookup,True,"Pfizer's total revenues for 2020, as reported in its 2020 10-K, were $41,908 million (about $41.908 billion).
+
+Answer: $41,908 million"

@@ -39,7 +39,7 @@ def read_answer_line(reply: str) -> str | None:
     pieces = reply.split("Answer:")
     if len(pieces) == 1:
         return None
-    return pieces[-1].strip()
+    return pieces[-1].strip().replace("\u2212", "-")
 
 
 def read_dollars(text: str) -> float | None:
