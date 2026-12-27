@@ -7,7 +7,6 @@ import anthropic
 import duckdb
 import pytest
 
-from verifin.evals import run_baseline as runner
 from verifin.evals.run_baseline import print_scores, run_baseline, run_question, save_results
 from verifin.llm.ask_model import create_tables
 
@@ -134,10 +133,9 @@ def test_scores_are_counted_for_each_type(capsys):
     assert capsys.readouterr().out == "calculated: 1 of 1\nlookup: 2 of 3\n"
 
 
-def test_saved_results_read_back_the_same(tmp_path, monkeypatch):
+def test_saved_results_read_back_the_same(tmp_path):
     path = tmp_path / "results.csv"
-    monkeypatch.setattr(runner, "RESULTS_FILE", path)
-    save_results(RESULTS)
+    save_results(RESULTS, path)
     with path.open(newline="", encoding="utf-8") as file:
         rows = list(csv.DictReader(file))
     assert rows == [{**result, "correct": str(result["correct"])} for result in RESULTS]
