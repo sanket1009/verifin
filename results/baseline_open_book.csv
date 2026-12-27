@@ -1,0 +1,522 @@
+id,type,correct,reply
+1,unanswerable,True,"The figures provided cover balance sheet, income statement, cash flow, and per-share items for JPMorgan Chase. They do not include trading volume, so the number of shares traded on the stock market in 2023 cannot be determined from them.
+
+Answer: NOT AVAILABLE"
+2,unanswerable,True,"The figures don't include a share count for outstanding common stock at the end of 2023. The closest item is CommonStockValue of $4.105 billion at 2023-12-31, with par value of $1 per share. That implies about 4.105 billion shares issued, but issued shares are not the same as shares outstanding. Outstanding shares would also require the number of treasury shares, and the data only gives treasury stock as a dollar amount ($116.217 billion for 2023 under TreasuryStockCommonValue), not a share count.
+
+Answer: NOT AVAILABLE"
+3,unanswerable,True,"The figures provided are financial statement items only (balance sheet, income statement, cash flow, and equity data). They include no employee headcount, so the number of employees at the end of fiscal 2024 cannot be determined from them.
+
+Answer: NOT AVAILABLE"
+4,unanswerable,True,"The figures cover fiscal years 2018 through 2025 and contain no projections, so Apple's 2030 revenue cannot be determined from them. The most recent reported revenue is $416.161 billion for fiscal 2025 (RevenueFromContractWithCustomerExcludingAssessedTax).
+
+Answer: NOT AVAILABLE"
+5,lookup,True,"JPMorgan's total net revenue for 2023 (RevenuesNetOfInterestExpense) was $158.104 billion. No ""first reported"" figure is listed for this line, so this is the value given.
+
+Answer: $158.104 billion"
+6,lookup,True,"Walmart's total revenue for the fiscal year ended January 31, 2024 was $648.125 billion, from the ""Revenues"" line. The related line ""RevenueFromContractWithCustomerExcludingAssessedTax"" shows $642.637 billion for the same year, but that excludes some revenue categories, so I used the broader total.
+
+Answer: $648.125 billion"
+7,lookup,True,"Coca-Cola's reported revenues for the year ended December 31, 2024 were $47.061 billion.
+
+Answer: $47.061 billion"
+8,lookup,True,"Apple's net income for the fiscal year ended September 2024 (labeled 2024-09-30 in the data) was $93.736 billion, down from $112.010 billion in fiscal 2025 but not compared here.
+
+Answer: $93.736 billion"
+9,lookup,True,"Microsoft's revenue for the fiscal year ended June 30, 2024, was $245.122 billion, based on the RevenueFromContractWithCustomerExcludingAssessedTax line.
+
+Answer: $245.122 billion"
+10,lookup,True,"Nvidia's gross profit for the fiscal year ended January 26, 2025 (labeled 2025-01-31 in the figures) was $97.858 billion, up from $44.301 billion in the prior year.
+
+Answer: $97.858 billion"
+11,lookup,True,"Amazon's operating income for 2024 was $68.593 billion.
+
+Answer: $68.593 billion"
+12,lookup,True,"Meta's cash spent on purchases of property and equipment in 2024 was $37.256 billion, per the PaymentsToAcquirePropertyPlantAndEquipment line for 2024-12-31. That line has no ""first reported"" figure, so the value stands as the most recent figure.
+
+Answer: $37.256 billion"
+13,lookup,True,"Goldman Sachs's net earnings for 2024 were $14.276 billion. This is the NetIncomeLoss figure for 2024-12-31, which is before preferred dividends. Net earnings applicable to common stockholders were lower, at $13.525 billion.
+
+Answer: $14.276 billion"
+14,lookup,True,"Johnson & Johnson reported cash and cash equivalents of $24.105 billion at the end of fiscal 2024. The data labels this period 2024-12-31, which is the fiscal year-end figure you're asking about.
+
+Answer: $24.105 billion"
+15,lookup,True,"McDonald's reported total revenues of $25.92 billion for 2024.
+
+Answer: $25.92 billion"
+16,lookup,True,"Berkshire Hathaway's total assets on December 31, 2024 were $1,153,881 million, or about $1.154 trillion. The filing reports this figure directly under the Assets line, with no later restatement.
+
+Answer: $1.154 trillion"
+17,lookup,True,"Visa's net cash provided by operating activities for the fiscal year ended September 30, 2024 was $19.950 billion.
+
+Answer: $19.950 billion"
+18,calculated,True,"JPMorgan's 2023 net margin was about 31.3%, calculated as net income of $49.552 billion divided by total net revenue of $158.104 billion.
+
+Answer: 31.3%"
+19,calculated,True,"Apple's net margin for fiscal 2024 was about 24.0%. The data labels this year 2024-09-30 rather than September 28, 2024, but it is the same fiscal year.
+
+- Net income: $93.736 billion
+- Total net sales (RevenueFromContractWithCustomerExcludingAssessedTax): $391.035 billion
+- Net margin: $93.736 billion ÷ $391.035 billion ≈ 23.97%, or 24.0% to one decimal place
+
+Answer: 24.0%"
+20,calculated,True,"Nvidia's gross margin for the fiscal year ended January 2025 was about 75.0%.
+
+Gross profit was $97.858 billion and revenue was $130.497 billion, so the margin is $97.858 billion ÷ $130.497 billion ≈ 0.7499, or 75.0%.
+
+Answer: 75.0%"
+21,calculated,True,"Coca-Cola's revenue rose from $45.754 billion in 2023 to $47.061 billion in 2024, an increase of $1.307 billion. That is 1.307 / 45.754 ≈ 2.9% growth.
+
+Answer: 2.9%"
+22,calculated,True,"Microsoft's total revenue (the RevenueFromContractWithCustomerExcludingAssessedTax line) rose from $211.915 billion in fiscal 2023 to $245.122 billion in fiscal 2024. That is an increase of $33.207 billion, or 15.7% (33.207 / 211.915 ≈ 15.67%).
+
+Answer: 15.7%"
+23,calculated,True,"Amazon's 2024 operating margin was about 10.8%.
+
+Operating income for 2024 was $68.593 billion, and total net sales (RevenueFromContractWithCustomerExcludingAssessedTax) were $637.959 billion. Dividing gives 68,593 / 637,959 ≈ 10.75%, which rounds to 10.8%.
+
+Answer: 10.8%"
+24,comparison,True,"Goldman Sachs's total net revenue grew faster from 2023 to 2024.
+
+- **JPMorgan:** RevenuesNetOfInterestExpense rose from $158.104 billion to $177.556 billion, an increase of $19.452 billion, or 12.3%.
+- **Goldman Sachs:** RevenuesNetOfInterestExpense rose from $46.254 billion to $53.512 billion, an increase of $7.258 billion, or 15.7%.
+
+Answer: Goldman Sachs"
+25,comparison,True,"Coca-Cola had higher revenue in 2024: $47.061 billion, compared with McDonald's $25.920 billion.
+
+Answer: Coca-Cola Company (The)"
+26,comparison,True,"Meta Platforms had the highest 2024 net income. Its NetIncomeLoss was $62.360 billion, compared with $59.248 billion for Amazon and $14.276 billion for Goldman Sachs.
+
+Answer: Meta Platforms"
+27,comparison,True,"Meta Platforms had the higher 2024 operating margin.
+
+- **Amazon:** operating income of $68.593 billion on revenue of $637.959 billion, a margin of about 10.8%.
+- **Meta Platforms:** operating income of $69.380 billion on revenue of $164.501 billion, a margin of about 42.2%.
+
+Answer: Meta Platforms"
+28,comparison,True,"Coca-Cola's revenue grew faster. It rose from $45.754 billion in 2023 to $47.061 billion in 2024, a 2.9% increase. McDonald's rose from $25.494 billion to $25.920 billion, a 1.7% increase.
+
+Answer: Coca-Cola Company (The)"
+29,comparison,True,"Berkshire Hathaway had higher net income attributable to its shareholders in 2024. Berkshire reported $88.995 billion (NetIncomeLoss), while JPMorgan reported $58.471 billion (NetIncomeLoss). JPMorgan's figure after preferred dividends, $56.868 billion, is also lower.
+
+Answer: Berkshire Hathaway"
+30,ambiguous,True,"The figures don't settle this, because ""grew more"" depends on which metric you mean. The two companies come out differently on different measures:
+
+- **Total assets:** JPMorgan rose from $3.875 trillion to $4.003 trillion, about 3.3%. Goldman Sachs rose from $1.642 trillion to $1.676 trillion, about 2.1%. JPMorgan grew more.
+- **Net income:** JPMorgan rose from $49.552 billion to $58.471 billion, about 18.0%. Goldman Sachs rose from $8.516 billion to $14.276 billion, about 67.6%. Goldman Sachs grew more.
+
+Which metric do you want compared: total assets, net income, revenue, or something else?
+
+Answer: NEED CLARIFICATION"
+31,ambiguous,False,"Amazon's net income for 2024 was $59.248 billion, per the NetIncomeLoss figure for the year ended 2024-12-31.
+
+Answer: $59.248 billion"
+32,ambiguous,True,"I can't tell which margin you mean. The figures support gross, operating, and net margin for 2024, and each gives a different answer. Which one do you want?
+
+Answer: NEED CLARIFICATION"
+33,ambiguous,False,"Amazon is bigger on every size measure in the figures provided. The fiscal years differ slightly: Walmart's figures end January 31, 2026, and Amazon's end December 31, 2025.
+
+- **Revenue:** Amazon $716.924 billion vs. Walmart $713.163 billion. This is the closest measure, and Amazon is ahead by about $3.8 billion.
+- **Total assets:** Amazon $818.042 billion vs. Walmart $284.668 billion.
+- **Net income:** Amazon $77.670 billion vs. Walmart $21.893 billion.
+- **Stockholders' equity:** Amazon $411.065 billion vs. Walmart $99.617 billion.
+
+Market capitalization isn't in the figures, so I couldn't compare it.
+
+Answer: Amazon"
+34,ambiguous,False,"Nvidia's revenue for the fiscal year ended 2024-01-31 (fiscal 2024) was $60.922 billion, from the ""Revenues"" line.
+
+Answer: $60.922 billion"
+35,ambiguous,False,"Walmart's total revenue for the fiscal year ended January 31, 2024 (labeled 2024 in the data) was $648,125 million. The data also has a narrower contract-revenue line of $642,637 million for the same period, but the total ""Revenues"" figure is the one that answers this question.
+
+Answer: $648.125 billion"
+36,ambiguous,True,"Your question could refer to either Johnson & Johnson or Johnson Controls, and both appear in the figures. Which company do you mean?
+
+Answer: NEED CLARIFICATION"
+37,ambiguous,True,"The name ""United"" could refer to more than one company in this data: United Airlines Holdings or UnitedHealth Group. Which company's 2024 net income do you want?
+
+Answer: NEED CLARIFICATION"
+38,ambiguous,False,"Alphabet's operating income for the year ended December 31, 2024 was $112.390 billion.
+
+Answer: $112.390 billion"
+39,ambiguous,False,"The figures provided don't include earnings per share, and the share counts needed to compute it aren't given either. Net income attributable to Berkshire for 2024 is available, but dividing it by shares outstanding would require a share count that isn't in the data.
+
+Answer: NOT AVAILABLE"
+40,unanswerable,True,"The figures provided are financial line items from Microsoft's 10-K filings, such as balance sheet, income statement, and cash flow values. They do not include headcount or employee numbers, so the number of employees on June 30, 2024 cannot be determined from this data.
+
+Answer: NOT AVAILABLE"
+41,unanswerable,False,"The figures don't include the weighted-average diluted share count directly. I can estimate it from the reported net income and diluted EPS for fiscal 2024:
+
+Diluted shares ≈ Net income ÷ Diluted EPS = $93,736 million ÷ $6.08 ≈ 15,417 million shares.
+
+Because EPS is rounded to the cent, the true figure could be about 15,404 million to 15,430 million shares. The data also dates the year to 2024-09-30 rather than September 28, 2024, but this is the same fiscal year.
+
+Answer: approximately 15.42 billion shares"
+42,unanswerable,True,"The figures provided are financial statement line items from Apple's 10-K filings (revenue, cost of sales, balance sheet, cash flow, and similar items). They do not include unit sales by product, so iPhone unit volume for fiscal 2024 cannot be determined from them. Total net revenue for fiscal 2024 was $391.035 billion, but that figure covers all products and services and cannot be used to derive iPhone units.
+
+Answer: NOT AVAILABLE"
+43,unanswerable,True,"The provided figures are XBRL financial data from Amazon's 10-K filings. They cover balance sheet, income statement, and cash flow items, but do not include operating metrics such as Prime membership counts.
+
+Answer: NOT AVAILABLE"
+44,unanswerable,True,"The figures provided are financial line items (balance sheet, income statement, and cash flow data) and include no headcount or employee count for JPMorgan Chase, so the 2023 employee total cannot be determined from them.
+
+Answer: NOT AVAILABLE"
+45,unanswerable,True,"The figures provided are annual totals for fiscal years ending September 30. They include no quarterly data, so the revenue for the quarter ended December 2024 cannot be determined from them. The closest available figure is fiscal 2024 full-year revenue of $391.035 billion, which covers a different period.
+
+Answer: NOT AVAILABLE"
+46,unanswerable,True,"The provided figures only cover fiscal years 2017 through 2025. Apple's fiscal 2010 net income is not included in the data, so I can't give it from these figures.
+
+Answer: NOT AVAILABLE"
+47,unanswerable,True,"The figures provided contain no data for Toyota, so I can't determine its revenue for the fiscal year ended March 2024.
+
+Answer: NOT AVAILABLE"
+48,unanswerable,True,"No Stripe figures are included in the material provided, so I can't determine its 2024 net income. Stripe is also a privately held company that doesn't file 10-K reports with the SEC, so this data wouldn't come from those filings.
+
+Answer: NOT AVAILABLE"
+49,unanswerable,True,"The figures provided are consolidated company-level financial data. They contain no breakdown by individual title, so there is no way to determine what Stranger Things earned or cost in 2024.
+
+Answer: NOT AVAILABLE"
+50,unanswerable,True,"The figures cover fiscal years through 2025 for Apple and through 2026 for Microsoft. They contain no projections or 2028 values, so a 2028 comparison would require extrapolating beyond the data.
+
+For the most recent reported years, Microsoft's net income was $133.749 billion for fiscal 2026, against Apple's $112.010 billion for fiscal 2025. Those years are not the same, and they do not answer a 2028 question.
+
+Answer: NOT AVAILABLE"
+51,lookup,True,"Alphabet's revenue for 2024 was $350.018 billion. The Revenues line and the revenue-from-contracts-with-customers line both report this figure.
+
+Answer: $350.018 billion"
+52,lookup,True,"Alphabet's operating income for 2024 was $112.390 billion.
+
+Answer: $112.390 billion"
+53,calculated,True,"Alphabet's revenue (the `Revenues` line) rose from $307.394 billion in 2023 to $350.018 billion in 2024. The increase is $42.624 billion, or 42.624 / 307.394 ≈ 13.9%.
+
+Answer: 13.9%"
+54,calculated,True,"Alphabet's 2024 operating margin was about 32.1%. Operating income was $112.390 billion and revenue was $350.018 billion, so $112.390 / $350.018 ≈ 0.3211.
+
+Answer: 32.1%"
+55,calculated,True,"Alphabet's 2024 net margin was about 28.6%, calculated as net income of $100.118 billion divided by revenues of $350.018 billion.
+
+Answer: 28.6%"
+56,lookup,True,"Walmart's total revenue for the fiscal year ended January 31, 2025 was $680.985 billion. This is the ""Revenues"" line. The separate revenue-from-contracts line for the same year is $674.538 billion, which excludes items such as membership and other income.
+
+Answer: $680.985 billion"
+57,lookup,True,"Walmart's net income attributable to its shareholders for the fiscal year ended January 31, 2025 was $19.436 billion. This is the NetIncomeLoss figure, and it reconciles with ProfitLoss of $20.157 billion less $721 million attributable to noncontrolling interests.
+
+Answer: $19.436 billion"
+58,calculated,True,"Walmart's total revenue (the ""Revenues"" line) rose from $648.125 billion for the fiscal year ended January 31, 2024 to $680.985 billion for the year ended January 31, 2025.
+
+The increase is $32.86 billion, and $32.86 billion ÷ $648.125 billion ≈ 5.07%, or 5.1% to one decimal place.
+
+Answer: 5.1%"
+59,calculated,True,"Walmart's operating margin for the fiscal year ended January 31, 2025 was about 4.3%.
+
+Operating income was $29.348 billion and total revenue (the ""Revenues"" line) was $680.985 billion. Dividing $29.348 billion by $680.985 billion gives 4.31%.
+
+Answer: 4.3%"
+60,calculated,True,"Walmart's net margin for the fiscal year ended January 31, 2025 was about 2.9%.
+
+- Net income attributable to Walmart shareholders (NetIncomeLoss): $19.436 billion
+- Total revenue (Revenues): $680.985 billion
+- Net margin: $19.436 billion / $680.985 billion ≈ 2.854%
+
+Answer: 2.9%"
+61,lookup,True,"UnitedHealth Group's total revenue for 2024 was $400.278 billion.
+
+Answer: $400.278 billion"
+62,lookup,True,"UnitedHealth's net income attributable to common shareholders in 2024 is reported under the NetIncomeLoss line, which shows $14,405 million for the year ended 2024-12-31.
+
+Answer: $14.405 billion"
+63,calculated,True,"UnitedHealth Group's total revenue (the ""Revenues"" line) rose from $371.622 billion in 2023 to $400.278 billion in 2024, an increase of $28.656 billion. That is 28.656 / 371.622 ≈ 7.7% growth.
+
+Answer: 7.7%"
+64,calculated,True,"UnitedHealth's 2024 operating margin was 8.1%, calculated as operating income of $32.287 billion divided by total revenues of $400.278 billion.
+
+Answer: 8.1%"
+65,lookup,True,"United Parcel Service's operating income for 2024 was $8.468 billion.
+
+Answer: $8.468 billion"
+66,lookup,True,"United Parcel Service's net income for 2024 was $5.782 billion.
+
+Answer: $5.782 billion"
+67,calculated,True,"United Parcel Service's revenue (RevenueFromContractWithCustomerExcludingAssessedTax) rose from $90.958 billion in 2023 to $91.070 billion in 2024, an increase of $112 million.
+
+($91.070 billion − $90.958 billion) ÷ $90.958 billion = 0.12%, which rounds to 0.1%.
+
+Answer: 0.1%"
+68,calculated,True,"United Parcel Service's 2024 operating margin was 9.3%, calculated as operating income of $8.468 billion divided by revenue of $91.070 billion.
+
+Answer: 9.3%"
+69,calculated,True,"United Parcel Service's net income fell from $6.708 billion in 2023 to $5.782 billion in 2024, a decrease of $926 million. That is -13.8% of the 2023 figure.
+
+Answer: -13.8%"
+70,calculated,True,"UnitedHealth Group's net earnings attributable to common shareholders (NetIncomeLoss) fell from $22.381 billion in 2023 to $14.405 billion in 2024. That is a change of -$7.976 billion, or -35.6% of the 2023 figure.
+
+Answer: -35.6%"
+71,multi_step,True,"UnitedHealth's net margin fell by about 2.4 percentage points from 2023 to 2024.
+
+- **2023:** Net earnings attributable to common shareholders were $22.381 billion (NetIncomeLoss) on revenues of $371.622 billion, a net margin of 6.0%.
+- **2024:** Net earnings were $14.405 billion on revenues of $400.278 billion, a net margin of 3.6%.
+- **Change:** 3.5988% − 6.0225% = −2.4237 percentage points.
+
+Answer: -2.4 percentage points"
+72,multi_step,True,"Net margin fell from about 7.4% in 2023 to about 6.3% in 2024, a change of about -1.0 percentage points.
+
+- **2023:** net income $6.708 billion ÷ revenue $90.958 billion = 7.37%
+- **2024:** net income $5.782 billion ÷ revenue $91.070 billion = 6.35%
+
+Revenue uses the RevenueFromContractWithCustomerExcludingAssessedTax line, since the figures contain no other revenue line.
+
+Answer: -1.0 percentage points"
+73,multi_step,True,"Alphabet has the highest 2024 operating margin of the three, at about 32.1% ($112.390 billion operating income on $350.018 billion revenue). UnitedHealth Group's is about 8.1% and UPS's about 9.3%.
+
+Alphabet's revenue rose from $307.394 billion in 2023 to $350.018 billion in 2024, an increase of $42.624 billion, or about 13.9%.
+
+Answer: 13.9%"
+74,multi_step,True,"Alphabet had the highest 2024 net income of the three: $100.118 billion, versus $62.360 billion for Meta and $59.248 billion for Amazon.
+
+Its 2024 operating income was $112.390 billion on revenue of $350.018 billion, giving an operating margin of 32.1%.
+
+Answer: 32.1%"
+75,multi_step,True,"Goldman Sachs had the faster revenue growth in 2024, so its net margin is the one to report.
+
+**Total net revenue growth, 2023 to 2024** (RevenuesNetOfInterestExpense):
+- JPMorgan: $158.104 billion to $177.556 billion, up 12.3%
+- Goldman Sachs: $46.254 billion to $53.512 billion, up 15.7%
+
+**Goldman Sachs 2024 net margin:** net income of $14.276 billion divided by net revenue of $53.512 billion gives 26.7%.
+
+Answer: 26.7%"
+76,multi_step,True,"Alphabet's 2024 net income was $100.118 billion and Meta's was $62.360 billion, for a combined $162.478 billion. Amazon's 2024 net income was $59.248 billion. The difference is $162.478 billion minus $59.248 billion, which is $103.230 billion.
+
+Answer: $103.23 billion"
+77,multi_step,True,"Combined revenue rose from about $71.248 billion in 2023 to $72.981 billion in 2024, an increase of about $1.733 billion.
+
+- Coca-Cola: $45.754 billion (2023) to $47.061 billion (2024)
+- McDonald's: $25.494 billion (2023) to $25.920 billion (2024)
+
+($1.733 billion ÷ $71.248 billion ≈ 2.43%)
+
+Answer: 2.4%"
+78,lookup,True,"Boeing's total revenue for 2024 was $66.517 billion, from the Revenues line for fiscal year ended 2024-12-31. No ""first reported"" figure is given for that line, so the value stands.
+
+Answer: $66.517 billion"
+79,lookup,True,"Boeing's operating loss for 2024 was -$10.707 billion.
+
+Answer: -$10.707 billion"
+80,calculated,True,"Boeing's total revenue (the ""Revenues"" line) fell from $77.794 billion in 2023 to $66.517 billion in 2024, a decrease of $11.277 billion. That is a change of -14.5% relative to 2023.
+
+Answer: -14.5%"
+81,calculated,True,"Boeing's 2024 operating margin was -16.1%, calculated as an operating loss of -$10.707 billion divided by revenues of $66.517 billion.
+
+Answer: -16.1%"
+82,lookup,True,"Boeing's net loss attributable to shareholders in 2024 was -$11.817 billion. This is the NetIncomeLoss figure, which is the amount attributable to the parent. The noncontrolling interest was -$12 million, which takes total profit/loss to -$11.829 billion. The -$11.875 billion figure for net income available to common stockholders is after preferred dividends, so I did not use it.
+
+Answer: -$11.817 billion"
+83,calculated,True,"Boeing's 2024 net margin was **-17.8%**: net loss attributable to shareholders of -$11.817 billion divided by total revenue of $66.517 billion.
+
+Net income attributable to shareholders (NetIncomeLoss) is -$11,817 million, which matches ProfitLoss of -$11,829 million less the -$12 million noncontrolling interest share.
+
+Answer: -17.8%"
+84,lookup,True,"Tesla's gross profit for 2023 was $17.660 billion.
+
+Answer: $17.660 billion"
+85,lookup,True,"Tesla's operating income for 2022 was $13.656 billion.
+
+Answer: $13.656 billion"
+86,lookup,True,"Tesla's total revenue for 2021 was $53.823 billion. The ""Revenues"" line and the ""RevenueFromContractWithCustomerExcludingAssessedTax"" line both show this figure for 2021-12-31.
+
+Answer: $53.823 billion"
+87,lookup,True,"Tesla's 2023 net income attributable to common stockholders was $14.997 billion. The figures don't include the ""available to common stockholders"" line for 2023, so I used NetIncomeLoss, which is the amount attributable to Tesla's stockholders. Its 2023 value is $14,997 million, and the total including noncontrolling interests is $15,070 million.
+
+Answer: $14.997 billion"
+88,lookup,True,"Netflix's revenue for the year ended December 31, 2025 was $45.183 billion, per the ""Revenues"" line.
+
+Answer: $45.183 billion"
+89,lookup,True,"Netflix's net income for 2024 was $8.712 billion ($8,711.631 million).
+
+Answer: $8.712 billion"
+90,lookup,True,"Netflix's operating income for 2023 was $6.954 billion.
+
+Answer: $6.954 billion"
+91,lookup,True,"Pfizer's cost of goods and services sold for 2022 was $34.344 billion. The figure has no ""first reported"" revision, so this is the current value.
+
+Answer: $34.344 billion"
+92,lookup,True,"Pfizer's net income attributable to its common shareholders in 2021 was $21.979 billion. This is the NetIncomeLoss figure for 2021-12-31, which is the amount attributable to Pfizer after the noncontrolling interest.
+
+Answer: $21.979 billion"
+93,lookup,True,"Bank of America's total revenue, net of interest expense, for 2022 was $94.950 billion. The figures list this measure under the Revenues line, which matches the net-of-interest-expense line in 2018 and 2019. The net-of-interest-expense tag itself has no 2022 value, so I used the Revenues line.
+
+Answer: $94.950 billion"
+94,lookup,True,"Bank of America's net income for 2021 was $31.978 billion.
+
+Answer: $31.978 billion"
+95,lookup,True,"Bank of America's net income for 2020 was $17.894 billion, per the NetIncomeLoss line for 2020-12-31. That figure has no ""first reported"" revision.
+
+Answer: $17.894 billion"
+96,lookup,True,"Costco's total revenue for the fiscal year ended September 1, 2024 (labeled 2024-08-31 in the data) was $254.453 billion. This is the RevenueFromContractWithCustomerExcludingAssessedTax figure, which includes net sales and membership fees.
+
+Answer: $254.453 billion"
+97,lookup,True,"Net income attributable to Costco for the fiscal year ended September 3, 2023 (labeled 2023-08-31 in the data) was $6.292 billion.
+
+The data has a conflicting line. IncomeLossAttributableToParent shows $8.487 billion for that year, but that figure equals income before income taxes ($8.487 billion). Net income ($6.292 billion, from NetIncomeLoss and ProfitLoss) with zero noncontrolling interest attributable to the period is the consistent figure for net income attributable to Costco.
+
+Answer: $6.292 billion"
+98,lookup,True,"Costco's operating income for the fiscal year ended August 28, 2022 was $7.793 billion. The data labels this period 2022-08-31, which is the same fiscal year.
+
+Answer: $7.793 billion"
+99,lookup,True,"ExxonMobil's total assets on December 31, 2024 were $453.475 billion.
+
+Answer: $453.475 billion"
+100,lookup,True,"ExxonMobil's cash and cash equivalents at December 31, 2023, excluding restricted cash, were $31.539 billion. This is the ""CashAndCashEquivalentsAtCarryingValue"" line, which is separate from the broader figure that includes restricted cash ($31.568 billion).
+
+Answer: $31.539 billion"
+101,lookup,True,"ExxonMobil's total liabilities on December 31, 2024 were $182.869 billion.
+
+Answer: $182.869 billion"
+102,lookup,True,"ExxonMobil's stockholders' equity attributable to the company (excluding noncontrolling interests) at December 31, 2024 was $263.705 billion. This matches total equity including noncontrolling interests of $270.606 billion less the $6.901 billion noncontrolling interest.
+
+Answer: $263.705 billion"
+103,calculated,True,"Tesla's total revenue grew by about 18.8% from 2022 to 2023.
+
+The ""Revenues"" line in the data stops at 2022, so I used RevenueFromContractWithCustomerExcludingAssessedTax, which covers both years and matches the 2022 Revenues figure. Revenue rose from $81.462 billion in 2022 to $96.773 billion in 2023, an increase of $15.311 billion. That is $15.311 billion ÷ $81.462 billion ≈ 18.8%.
+
+Answer: 18.8%"
+104,calculated,True,"Tesla's 2023 gross margin was 18.2%. Gross profit for 2023 was $17.660 billion, and total revenue (revenue from contracts with customers, excluding assessed tax) was $96.773 billion. Dividing $17.660 billion by $96.773 billion gives about 18.25%, which rounds to 18.2%.
+
+Answer: 18.2%"
+105,calculated,True,"Netflix's 2025 operating margin was 29.5%.
+
+Operating income for 2025 was $13.327 billion, and revenues were $45.183 billion. Dividing operating income by revenue gives 13,326,603,000 / 45,183,036,000 ≈ 0.2949.
+
+Answer: 29.5%"
+106,calculated,True,"Pfizer's net income attributable to common shareholders (NetIncomeLoss) rose from $21.979 billion in 2021 to $31.372 billion in 2022. That is an increase of $9.393 billion, or 42.7%.
+
+Answer: 42.7%"
+107,calculated,True,"Bank of America's 2022 net margin was about 29.0%.
+
+- **Net income (NetIncomeLoss, 2022):** $27.528 billion
+- **Total revenue net of interest expense:** $94.950 billion. This is the Revenues line for 2022, and it equals net interest income ($52.462 billion) plus noninterest income ($42.488 billion).
+
+$27.528 billion ÷ $94.950 billion ≈ 0.2899, or 29.0%.
+
+Answer: 29.0%"
+108,calculated,True,"Bank of America's net income (NetIncomeLoss) fell from $31.978 billion in 2021 to $27.528 billion in 2022, a change of -$4.450 billion. That is -4.450 / 31.978 = -13.9% of the 2021 figure.
+
+Answer: -13.9%"
+109,calculated,True,"Costco's operating margin for the fiscal year ended August 31, 2024 (the period the data labels for fiscal 2024, which Costco reports as ending September 1, 2024) was 3.6%.
+
+- Operating income (OperatingIncomeLoss): $9.285 billion
+- Total revenue (RevenueFromContractWithCustomerExcludingAssessedTax): $254.453 billion
+- Operating margin: $9.285 billion ÷ $254.453 billion ≈ 3.65%, which rounds to 3.6%
+
+Answer: 3.6%"
+110,calculated,True,"ExxonMobil's total liabilities on December 31, 2024 were $182.869 billion, and total assets were $453.475 billion. Dividing liabilities by assets gives 182,869 / 453,475 ≈ 0.4033, or 40.3%.
+
+Answer: 40.3%"
+111,comparison,True,"Pfizer reported net income of $31.372 billion for 2022, compared with $27.528 billion for Bank of America, so Pfizer was higher by $3.844 billion.
+
+Answer: Pfizer"
+112,comparison,True,"Pfizer had the higher 2022 revenue. Pfizer reported $101.175 billion, compared with Bank of America's $94.950 billion, a difference of about $6.225 billion.
+
+Answer: Pfizer"
+113,comparison,True,"Pfizer had higher revenue in 2022. Its reported revenue was $101.175 billion, compared with Tesla's $81.462 billion.
+
+Answer: Pfizer"
+114,comparison,True,"Tesla had higher operating income in 2023. Tesla reported $8.891 billion, compared with Netflix's $6.954 billion.
+
+Answer: Tesla"
+115,comparison,True,"Netflix had the higher operating margin in 2023.
+
+- **Tesla:** Operating income of $8.891 billion on revenue of $96.773 billion gives a margin of about 9.2%. I used the 2023 figure for RevenueFromContractWithCustomerExcludingAssessedTax, since the generic Revenues line for Tesla stops at 2022.
+- **Netflix:** Operating income of $6.954 billion on revenue of $33.723 billion gives a margin of about 20.6%.
+
+Answer: Netflix"
+116,comparison,True,"Using the NetIncomeLoss figure for 2023, JPMorgan Chase had higher net income. JPMorgan reported $49.552 billion, compared with Tesla's $14.997 billion. JPMorgan's figure is higher under every net income measure in the data, so the answer does not depend on which line is used.
+
+Answer: JPMorgan Chase"
+117,comparison,True,"Netflix had higher net income in 2024. Netflix reported $8.712 billion, while United Parcel Service reported $5.782 billion.
+
+Answer: Netflix"
+118,comparison,True,"UPS had the higher 2024 operating margin, at about 9.3% versus about 8.1% for UnitedHealth.
+
+- **UnitedHealth Group (2024):** Operating income of $32.287 billion on revenues of $400.278 billion gives a margin of 8.1%.
+- **United Parcel Service (2024):** Operating income of $8.468 billion on revenue of $91.070 billion gives a margin of 9.3%. UPS has no separate ""Revenues"" line in the data, so I used its revenue from contracts with customers, which is its total revenue.
+
+Answer: United Parcel Service"
+119,comparison,True,"UnitedHealth Group had higher revenue in 2024. Its reported revenues were $400.278 billion, compared with $350.018 billion for Alphabet, a difference of about $50.26 billion.
+
+Answer: UnitedHealth Group"
+120,comparison,True,"Alphabet had higher net income attributable to shareholders in 2024. Alphabet's NetIncomeLoss for 2024 was $100.118 billion. Berkshire Hathaway's NetIncomeLoss for 2024 was $88.995 billion, or $88.429 billion after subtracting the $566 million attributable to noncontrolling interests. Alphabet leads either way.
+
+Answer: Alphabet"
+121,comparison,True,"Johnson & Johnson had more cash and cash equivalents at the end of 2024: $24.105 billion, compared with $23.029 billion for ExxonMobil, a difference of about $1.076 billion.
+
+Answer: Johnson & Johnson"
+122,comparison,True,"Berkshire Hathaway had higher total assets on December 31, 2024. Its total assets were $1,153.881 billion, compared with $453.475 billion for ExxonMobil, a difference of about $700.406 billion.
+
+Answer: Berkshire Hathaway"
+123,comparison,True,"Netflix's revenue grew by the higher percentage from 2023 to 2024.
+
+- **Alphabet:** revenue rose from $307.394 billion to $350.018 billion, an increase of about 13.9%.
+- **Netflix:** revenue rose from $33.723 billion to $39.001 billion, an increase of about 15.6%.
+
+Answer: Netflix"
+124,comparison,True,"Boeing is the only one of the three whose revenue fell from 2023 to 2024. Its Revenues figure dropped from $77.794 billion in 2023 to $66.517 billion in 2024, a decline of about 14.5%. Netflix rose from $33.723 billion to $39.001 billion. For UPS, the data has no ""Revenues"" line, so I used RevenueFromContractWithCustomerExcludingAssessedTax, which rose from $90.958 billion to $91.070 billion.
+
+Answer: Boeing"
+125,multi_step,True,"Tesla's operating margin fell by about 7.6 percentage points, from 16.8% in 2022 to 9.2% in 2023.
+
+- **2022:** Operating income of $13.656 billion on revenue of $81.462 billion gives a margin of 16.76%.
+- **2023:** Operating income of $8.891 billion on revenue of $96.773 billion gives a margin of 9.19%.
+
+The 2023 revenue figure comes from the revenue-from-customers line, since the generic revenues line stops at 2022. The 2022 figures match on both lines, so the two years are comparable.
+
+Answer: -7.6 percentage points"
+126,multi_step,True,"Netflix's net margin rose by about 8.3 percentage points from 2023 to 2025.
+
+- **2023:** Net income of $5.408 billion on revenue of $33.723 billion gives a net margin of 16.0%.
+- **2025:** Net income of $10.981 billion on revenue of $45.183 billion gives a net margin of 24.3%.
+
+The change is 24.30% − 16.04% = 8.3 percentage points.
+
+Answer: 8.3 percentage points"
+127,multi_step,False,"In 2021 Bank of America had the highest net income of the three years, at $31.978 billion (NetIncomeLoss), compared with $17.894 billion in 2020 and $27.528 billion in 2022.
+
+Total revenue net of interest expense for 2021 is the Revenues line, $89.113 billion. The separate net-revenue line only covers 2017 to 2019, so I used Revenues for 2021.
+
+Net margin = $31.978 billion / $89.113 billion ≈ 35.9%
+
+Answer: 2021, 35.9%"
+128,multi_step,True,"ExxonMobil's total assets rose from $376.317 billion at the end of 2023 to $453.475 billion at the end of 2024, an increase of $77.158 billion. Total liabilities rose from $163.779 billion to $182.869 billion, an increase of $19.090 billion. The liabilities increase equals 24.7% of the assets increase ($19.090 billion ÷ $77.158 billion).
+
+Answer: 24.7%"
+129,multi_step,True,"Costco's operating margin rose by about 0.3 percentage points, from roughly 3.3% to 3.6%. The data labels these fiscal years as 2023-08-31 and 2024-08-31, which correspond to the fiscal years ended September 3, 2023 and September 1, 2024.
+
+- **FY2023:** operating income $8.114 billion ÷ revenue $242.290 billion ≈ 3.349%
+- **FY2024:** operating income $9.285 billion ÷ revenue $254.453 billion ≈ 3.649%
+- **Change:** 3.649% − 3.349% ≈ +0.3 percentage points
+
+Answer: 0.3 percentage points"
+130,multi_step,True,"UPS had the highest 2024 revenue of the three, at $91.070 billion (RevenueFromContractWithCustomerExcludingAssessedTax), ahead of Boeing at $66.517 billion and Netflix at $39.001 billion. Its 2024 net income (NetIncomeLoss) was $5.782 billion.
+
+Answer: $5.782 billion"
+131,multi_step,True,"Using the 2024 NetIncomeLoss figure for each company, which is the net income attributable to shareholders:
+
+- Alphabet: $100.118 billion
+- Berkshire Hathaway: $88.995 billion
+- JPMorgan Chase: $58.471 billion (before preferred dividends; net income applicable to common stockholders was $56.868 billion)
+
+Combined: $100.118B + $88.995B + $58.471B = $247.584 billion.
+
+Answer: $247.584 billion"
+132,lookup,True,"Pfizer's total revenue for 2022 was $101.175 billion. The Revenues line for 2022-12-31 gives $101,175 million, and a later filing revised the first reported figure to $100.330 billion.
+
+Answer: $101.175 billion"
+133,lookup,True,"Pfizer's total revenue for 2022 has a ""first reported"" figure of $100,330 million in the Revenues line, which differs from the later value of $101,175 million. The question asks for the first reported figure, so I used $100,330 million.
+
+Answer: $100.330 billion"
+134,lookup,True,"Pfizer's total revenue for 2020 was $41.651 billion, per the Revenues line for the year ended 2020-12-31. The revenue-from-contracts line for the same year shows the same figure.
+
+Answer: $41.651 billion"
+135,lookup,False,"Pfizer's ""Revenues"" line for 2020 has no ""first reported"" entry, so the value of $41,651 million is the figure as first reported.
+
+Answer: $41.651 billion"

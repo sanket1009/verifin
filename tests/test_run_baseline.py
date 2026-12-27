@@ -7,7 +7,6 @@ import anthropic
 import duckdb
 import pytest
 
-from verifin.evals import run_baseline as runner
 from verifin.evals.run_baseline import print_scores, run_baseline, run_question, save_results
 from verifin.llm.ask_model import create_tables
 
@@ -16,12 +15,13 @@ ROW = {
     "id": "18",
     "type": "calculated",
     "question": "What was JPMorgan's net margin in 2023?",
+    "prompt": "What was JPMorgan's net margin in 2023?",
     "answer": "31.34",
     "unit": "percent",
 }
 
 
-THREE_ROWS = [{**ROW, "id": str(n), "question": f"Question {n}?"} for n in (1, 2, 3)]
+THREE_ROWS = [{**ROW, "id": str(n), "prompt": f"Question {n}?"} for n in (1, 2, 3)]
 
 
 class FakeClient:
@@ -74,11 +74,11 @@ def test_wrong_reply_is_marked_wrong():
     assert result["correct"] is False
 
 
-def test_sends_the_question_and_rules_but_never_the_gold_answer():
+def test_sends_the_prompt_and_rules_but_never_the_gold_answer():
     client = FakeClient("Answer: 31.34%")
     run_question(new_cache(), client, RULES, ROW)
     sent = client.calls[0]
-    assert sent["messages"] == [{"role": "user", "content": ROW["question"]}]
+    assert sent["messages"] == [{"role": "user", "content": ROW["prompt"]}]
     assert sent["system"] == RULES
     assert ROW["answer"] not in str(sent)
 
@@ -133,10 +133,9 @@ def test_scores_are_counted_for_each_type(capsys):
     assert capsys.readouterr().out == "calculated: 1 of 1\nlookup: 2 of 3\n"
 
 
-def test_saved_results_read_back_the_same(tmp_path, monkeypatch):
+def test_saved_results_read_back_the_same(tmp_path):
     path = tmp_path / "results.csv"
-    monkeypatch.setattr(runner, "RESULTS_FILE", path)
-    save_results(RESULTS)
+    save_results(RESULTS, path)
     with path.open(newline="", encoding="utf-8") as file:
         rows = list(csv.DictReader(file))
     assert rows == [{**result, "correct": str(result["correct"])} for result in RESULTS]

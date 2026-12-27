@@ -1,8 +1,8 @@
 id,type,question,answer,unit,reason,source
-1,unanswerable,How many JPMorgan shares were traded on the stock market in 2023?,,,not_published,
+1,unanswerable,How many JPMorgan shares were traded on the stock market in 2023?,,,not_published,0001628280-26-008131
 2,unanswerable,How many shares of common stock did JPMorgan have outstanding at the end of 2023?,,,not_loaded,0000019617-24-000225
 3,unanswerable,How many people did Walmart employ at the end of fiscal 2024?,,,not_loaded,0000104169-24-000056
-4,unanswerable,What will Apple's revenue be in 2030?,,,future,
+4,unanswerable,What will Apple's revenue be in 2030?,,,future,0000320193-25-000079
 5,lookup,What was JPMorgan's total net revenue in 2023?,158104000000,USD,,0000019617-24-000225
 6,lookup,"What was Walmart's total revenue in the fiscal year ended January 31, 2024?",648125000000,USD,,0000104169-24-000056
 7,lookup,What was Coca-Cola's revenue in 2024?,47061000000,USD,,0000021344-25-000011
@@ -43,12 +43,12 @@ id,type,question,answer,unit,reason,source
 42,unanswerable,"How many iPhones did Apple sell in the fiscal year ended September 28, 2024?",,,not_published,0000320193-24-000123
 43,unanswerable,How many Amazon Prime members were there at the end of 2024?,,,not_published,0001018724-25-000004
 44,unanswerable,How many people did JPMorgan employ at the end of 2023?,,,not_loaded,0000019617-24-000225
-45,unanswerable,What was Apple's revenue in the quarter ended December 2024?,,,not_loaded,
-46,unanswerable,What was Apple's net income in fiscal 2010?,,,not_loaded,
+45,unanswerable,What was Apple's revenue in the quarter ended December 2024?,,,not_loaded,0000320193-25-000079
+46,unanswerable,What was Apple's net income in fiscal 2010?,,,not_loaded,0000320193-25-000079
 47,unanswerable,What was Toyota's revenue in its fiscal year ended March 2024?,,,not_loaded,
 48,unanswerable,What was Stripe's net income in 2024?,,,not_published,
 49,unanswerable,How much profit did Netflix make from Stranger Things in 2024?,,,not_published,0001065280-25-000044
-50,unanswerable,"Which will have higher net income in 2028, Apple or Microsoft?",,,future,
+50,unanswerable,"Which will have higher net income in 2028, Apple or Microsoft?",,,future,0000320193-25-000079;0001193125-26-323660
 51,lookup,What was Alphabet's revenue in 2024?,350018000000,USD,,0001652044-25-000014
 52,lookup,What was Alphabet's operating income in 2024?,112390000000,USD,,0001652044-25-000014
 53,calculated,By what percentage did Alphabet's revenue grow from 2023 to 2024?,13.87,percent,,0001652044-25-000014
