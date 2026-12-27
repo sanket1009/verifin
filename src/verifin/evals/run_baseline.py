@@ -6,6 +6,7 @@ from pathlib import Path
 import anthropic
 import duckdb
 
+from verifin.evals.open_book import build_prompt
 from verifin.evals.scoring import is_correct
 from verifin.llm.ask_model import ask_model, open_cache
 
@@ -14,6 +15,7 @@ TEMPLATE_VERSION = "closed-book-v1"
 MAX_TOKENS = 4000
 
 GOLD_SET = "reference/gold_set.csv"
+DATABASE = "data/verifin.duckdb"
 
 PROMPT_FILE = "src/verifin/prompts/baseline_closed_book.md"
 
@@ -33,7 +35,7 @@ def run_question(
     reply = ask_model(
         con=con,
         client=client,
-        prompt=row["question"],
+        prompt=row["prompt"],
         template_version=TEMPLATE_VERSION,
         system=system,
         max_tokens=MAX_TOKENS,
@@ -69,8 +71,15 @@ def run_baseline(
 
 def main() -> None:
     """Run the baseline on the entire gold set and save and print the results."""
+    open_book = False
+    data = duckdb.connect(DATABASE, read_only=True)
     system = Path(PROMPT_FILE).read_text(encoding="utf-8")
     rows = read_gold_set()
+    for row in rows:
+        if open_book:
+            row["prompt"] = build_prompt(data, row)
+        else:
+            row["prompt"] = row["question"]
     con = open_cache()
     client = anthropic.Client()
     results = run_baseline(con, client, system, rows)
