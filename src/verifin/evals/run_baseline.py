@@ -5,6 +5,8 @@ from pathlib import Path
 
 import anthropic
 import duckdb
+import sys
+import csv
 
 from verifin.evals.open_book import build_prompt
 from verifin.evals.scoring import is_correct
@@ -67,7 +69,7 @@ def run_baseline(
 
 def main() -> None:
     """Run the baseline on the entire gold set and save and print the results."""
-    book = "closed"
+    book = sys.argv[1]
     data = duckdb.connect(DATABASE, read_only=True)
     system = Path(f"src/verifin/prompts/baseline_{book}_book.md").read_text(encoding="utf-8")
     rows = read_gold_set()
