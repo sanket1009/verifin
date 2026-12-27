@@ -1,12 +1,14 @@
 """Tests for the baseline runner, with a fake client so nothing is sent to Anthropic."""
 
+import csv
 from types import SimpleNamespace
 
 import anthropic
 import duckdb
 import pytest
 
-from verifin.evals.run_baseline import run_baseline, run_question
+from verifin.evals import run_baseline as runner
+from verifin.evals.run_baseline import print_scores, run_baseline, run_question, save_results
 from verifin.llm.ask_model import create_tables
 
 RULES = "End every reply with one Answer: line."
@@ -114,3 +116,27 @@ def test_a_bug_in_our_own_code_stops_the_run():
     rows = [{**ROW, "unit": "bananas"}]
     with pytest.raises(ValueError, match="Unknown unit"):
         run_baseline(new_cache(), FakeClient("Answer: 31.34%"), RULES, rows)
+
+
+# Scores and the results file
+
+RESULTS = [
+    {"id": "1", "type": "lookup", "reply": "It fell, then rose.\n\nAnswer: 5%", "correct": True},
+    {"id": "2", "type": "calculated", "reply": "Answer: 7%", "correct": True},
+    {"id": "3", "type": "lookup", "reply": 'The "net" figure.\nAnswer: 9%', "correct": False},
+    {"id": "4", "type": "lookup", "reply": "Answer: 2%", "correct": True},
+]
+
+
+def test_scores_are_counted_for_each_type(capsys):
+    print_scores(RESULTS)
+    assert capsys.readouterr().out == "calculated: 1 of 1\nlookup: 2 of 3\n"
+
+
+def test_saved_results_read_back_the_same(tmp_path, monkeypatch):
+    path = tmp_path / "results.csv"
+    monkeypatch.setattr(runner, "RESULTS_FILE", path)
+    save_results(RESULTS)
+    with path.open(newline="", encoding="utf-8") as file:
+        rows = list(csv.DictReader(file))
+    assert rows == [{**result, "correct": str(result["correct"])} for result in RESULTS]
