@@ -39,3 +39,22 @@ def company_text(data: duckdb.DuckDBPyConnection, cik: int) -> str:
     for row in read_company_rows(data, cik):
         lines.append(format_row(row))
     return "\n".join(lines)
+
+
+def find_companies(data: duckdb.DuckDBPyConnection, source: str) -> list[int]:
+    """Return the company ID of each filing in a gold set source, or [] ifit is empty."""
+    ciks = []
+    for adsh in source.split(";"):
+        row = data.execute("SELECT company_cik FROM filings WHERE adsh = ?", [adsh]).fetchone()
+        if row is not None:
+            ciks.append(row[0])
+    return ciks
+
+
+def build_prompt(data: duckdb.DuckDBPyConnection, row: dict) -> str:
+    """Return the numbers of each company in the question, with the question at the end."""
+    parts = []
+    for cik in find_companies(data, row["source"]):
+        parts.append(company_text(data, cik))
+    parts.append("Question: " + row["question"])
+    return "\n\n".join(parts)
