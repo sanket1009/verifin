@@ -2,9 +2,9 @@
 
 import re
 
-UNITS = {"billion": 1_000_000_000, "million": 1_000_000, "": 1}
+UNITS = {"trillion": 1_000_000_000_000, "billion": 1_000_000_000, "million": 1_000_000, "": 1}
 
-DOLLAR_PATTERN = r"(-?)\$([\d.,]*\d) ?(billion|million)?"
+DOLLAR_PATTERN = r"(-?)\$([\d.,]*\d) ?(trillion|billion|million)?"
 
 PERCENT_PATTERN = r"-?[\d.,]*\d"
 

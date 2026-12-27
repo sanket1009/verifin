@@ -58,6 +58,7 @@ def test_long_minus_becomes_a_normal_minus():
 @pytest.mark.parametrize(
     ("text", "expected"),
     [
+        ("$1.154 trillion", 1_154_000_000_000),
         ("$5.782 billion", 5_782_000_000),
         ("$5,782 million", 5_782_000_000),
         ("$5,782,000,000", 5_782_000_000),
